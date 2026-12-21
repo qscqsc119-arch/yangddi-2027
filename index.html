@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="2026년 12월 2일 국회를 통과한 2027년 예산 기준으로, 확정된 출산·양육 지원 6가지와 법 통과를 기다리는 예정 4가지, 미정 1가지를 한눈에 정리했어요.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="진우야놀자">
+<meta property="og:title" content="2027 예비 양띠맘 출산·양육 지원 총정리">
+<meta property="og:description" content="아동수당 10세 미만 확대부터 아이맞이지원금·아동기본수당까지, 확정과 예정을 한눈에 구분해서 정리했어요.">
+<meta property="og:url" content="https://qscqsc119-arch.github.io/yangddi-2027/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="2027 예비 양띠맘 출산·양육 지원 총정리">
+<meta name="twitter:description" content="확정 6가지 · 예정 4가지 · 미정 1가지. 2027년에 출산을 준비한다면 꼭 확인하세요.">
+<title>2027 예비 양띠맘 출산·양육 지원 총정리</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #FFFFFF;
+    --surface: #F5F5F7;
+    --surface-press: #EBEBEE;
+    --ink: #1D1D1F;
+    --body: #424245;
+    --muted: #6E6E73;
+    --faint: #86868B;
+    --hairline: rgba(0, 0, 0, 0.08);
+    --hairline-strong: #D2D2D7;
+    --accent: #007AFF;
+    --accent-ink: #0066CC;
+    --accent-soft: rgba(0, 122, 255, 0.10);
+    --green: #248A3D;
+    --green-soft: rgba(52, 199, 89, 0.14);
+    --orange: #B25000;
+    --orange-soft: rgba(255, 149, 0, 0.14);
+    --red: #D70015;
+    --red-soft: rgba(255, 59, 48, 0.10);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.65;
+    letter-spacing: -0.02em;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    font-variant-numeric: tabular-nums;
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  strong, b { font-weight: 600; color: var(--ink); }
+  a { color: inherit; }
+  .wrap {
+    max-width: 660px;
+    margin: 0 auto;
+    padding: 0 22px calc(64px + env(safe-area-inset-bottom));
+  }
+
+  /* ---------- HERO ---------- */
+  .hero { padding: 48px 0 6px; text-align: center; }
+  .hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  .hero-badges span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 28px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: var(--surface);
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--muted);
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+  }
+  .hero-badges span.blue { background: var(--accent-soft); color: var(--accent-ink); }
+  h1 {
+    margin-top: 18px;
+    font-size: clamp(30px, 8.4vw, 40px);
+    font-weight: 600;
+    line-height: 1.24;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+  h1 .num { color: var(--accent); }
+  .hero-lede {
+    margin: 18px auto 0;
+    max-width: 480px;
+    font-size: 17px;
+    line-height: 1.62;
+    color: var(--muted);
+    text-wrap: balance;
+  }
+
+  /* ---------- GLANCE ---------- */
+  .glance {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 26px;
+  }
+  .glance div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 13px 6px 12px;
+    border-radius: 18px;
+    background: var(--surface);
+  }
+  .glance b {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+  .glance small { font-size: 12px; color: var(--muted); line-height: 1.3; }
+  .legend {
+    margin: 12px auto 0;
+    max-width: 460px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--faint);
+    text-wrap: balance;
+  }
+
+  /* ---------- QUICK NAV ---------- */
+  .nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 28px;
+  }
+  .nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 46px;
+    padding: 10px 12px;
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 14.5px;
+    font-weight: 500;
+    text-decoration: none;
+    text-align: center;
+    white-space: nowrap;
+    transition: transform 120ms ease-out, background 150ms ease-out;
+  }
+  .nav a:active { transform: scale(0.97); background: var(--surface-press); }
+  .nav a span { flex: 0 0 auto; font-size: 12.5px; font-weight: 400; color: var(--faint); }
+
+  /* ---------- SECTION FRAME ---------- */
+  .section { margin-top: 54px; scroll-margin-top: 20px; }
+  .sec-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--accent-ink);
+    letter-spacing: -0.01em;
+  }
+  .sec-label span { color: var(--faint); font-weight: 400; }
+  h2 {
+    margin-top: 8px;
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.32;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+  .prose {
+    margin-top: 14px;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--body);
+  }
+
+  /* ---------- PILLS ---------- */
+  .pill {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+  .pill.ok { background: var(--green-soft); color: var(--green); }
+  .pill.wait { background: var(--orange-soft); color: var(--orange); }
+  .pill.tbd { background: #E5E5EA; color: var(--muted); }
+
+  /* ---------- CHANGE CARDS ---------- */
+  .changes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 22px;
+  }
+  .change {
+    background: var(--surface);
+    border-radius: 22px;
+    padding: 18px 18px 18px;
+  }
+  .change-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .chg-num {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--faint);
+    letter-spacing: 0.01em;
+    line-height: 1.3;
+  }
+  .chg-title {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.42;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+  .chg-big {
+    margin-top: 8px;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+  .chg-big .hl { color: var(--accent); }
+  .chg-big .arrow { color: var(--faint); font-weight: 400; margin: 0 2px; }
+  .chg-desc {
+    margin-top: 7px;
+    font-size: 14.5px;
+    line-height: 1.62;
+    color: var(--body);
+  }
+  .chg-desc strong { color: var(--ink); }
+
+  .warn {
+    margin-top: 11px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: #FFFFFF;
+    box-shadow: inset 0 0 0 1px rgba(255, 149, 0, 0.40);
+    font-size: 14px;
+    line-height: 1.58;
+    color: var(--body);
+  }
+  .warn strong { color: var(--orange); }
+
+  .mini-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 11px;
+  }
+  .mini-row {
+    background: #FFFFFF;
+    border-radius: 14px;
+    padding: 11px 13px;
+    line-height: 1.45;
+  }
+  .mini-row .k { display: block; font-size: 12.5px; color: var(--muted); line-height: 1.4; }
+  .mini-row .v { display: block; margin-top: 1px; font-size: 15px; font-weight: 600; letter-spacing: -0.015em; color: var(--ink); }
+
+  .amounts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7px;
+    margin-top: 11px;
+  }
+  .amounts div {
+    background: #FFFFFF;
+    border-radius: 14px;
+    padding: 12px 4px 11px;
+    text-align: center;
+    line-height: 1.3;
+  }
+  .amounts span { display: block; font-size: 12.5px; color: var(--muted); }
+  .amounts b { display: block; margin-top: 3px; font-size: 17px; font-weight: 600; letter-spacing: -0.025em; color: var(--ink); }
+  .amounts-note {
+    margin-top: 7px;
+    padding: 10px 13px;
+    border-radius: 14px;
+    background: #FFFFFF;
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: var(--body);
+  }
+  .amounts-note strong { color: var(--accent-ink); }
+
+  .split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+    margin-top: 11px;
+  }
+  .split div {
+    background: #FFFFFF;
+    border-radius: 14px;
+    padding: 11px 12px;
+    line-height: 1.4;
+  }
+  .split span { display: block; font-size: 12.5px; color: var(--muted); }
+  .split b { display: block; margin-top: 2px; font-size: 15.5px; font-weight: 600; letter-spacing: -0.02em; color: var(--ink); }
+
+  .chg-link {
+    display: inline-block;
+    margin-top: 11px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--accent-ink);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(0, 102, 204, 0.35);
+    line-height: 1.4;
+  }
+  .chg-note {
+    margin-top: 11px;
+    padding-top: 10px;
+    border-top: 1px solid var(--hairline);
+    font-size: 13px;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+
+  .note {
+    margin-top: 14px;
+    padding: 15px 18px;
+    border-radius: 16px;
+    background: #FFFFFF;
+    border: 1px solid var(--hairline);
+    font-size: 14px;
+    line-height: 1.62;
+    color: var(--body);
+  }
+  .note strong { color: var(--ink); }
+
+  /* ---------- CHECKLIST ---------- */
+  .progress-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 18px;
+  }
+  .progress-track {
+    flex: 1;
+    height: 6px;
+    border-radius: 999px;
+    background: #E5E5EA;
+    overflow: hidden;
+  }
+  .progress-fill {
+    display: block;
+    width: 0;
+    height: 100%;
+    border-radius: 999px;
+    background: var(--accent);
+    transition: width 220ms ease-out;
+  }
+  .progress-text {
+    flex: 0 0 auto;
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .progress-text strong { color: var(--ink); }
+
+  .todo-list {
+    list-style: none;
+    margin-top: 14px;
+    background: var(--surface);
+    border-radius: 24px;
+    padding: 4px 18px;
+  }
+  .todo {
+    display: flex;
+    gap: 11px;
+    align-items: flex-start;
+    padding: 15px 0;
+    border-top: 1px solid var(--hairline);
+  }
+  .todo:first-child { border-top: none; }
+  .todo-check {
+    flex: 0 0 auto;
+    width: 44px;
+    height: 44px;
+    margin: -8px -8px -8px -9px;
+    border: none;
+    background: transparent;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .todo-check .box {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 1.5px solid var(--hairline-strong);
+    background: #FFFFFF;
+    color: transparent;
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 150ms ease, border-color 150ms ease, transform 100ms ease;
+  }
+  .todo-check:active .box { transform: scale(0.9); }
+  .todo-check[aria-pressed="true"] .box {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #FFFFFF;
+  }
+  .todo-body { flex: 1; min-width: 0; }
+  .todo-title {
+    font-size: 15.5px;
+    font-weight: 600;
+    line-height: 1.46;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .todo.is-done .todo-title { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--hairline-strong); }
+  .todo-desc { margin-top: 3px; font-size: 13.5px; line-height: 1.56; color: var(--body); }
+  .todo.is-done .todo-desc { color: var(--muted); }
+  .todo-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+  .todo-tags .pill { min-height: 21px; padding: 2px 8px; font-size: 11.5px; }
+
+  /* ---------- LINKS ---------- */
+  .links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 22px;
+  }
+  .link-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 64px;
+    padding: 14px 18px;
+    border-radius: 18px;
+    background: var(--surface);
+    text-decoration: none;
+    transition: transform 120ms ease-out, background 150ms ease-out;
+  }
+  .link-card:active { transform: scale(0.98); background: var(--surface-press); }
+  .link-main { min-width: 0; }
+  .link-main b { display: block; font-size: 16.5px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.35; }
+  .link-main small { display: block; margin-top: 2px; font-size: 13px; color: var(--muted); line-height: 1.45; }
+  .link-go { flex: 0 0 auto; font-size: 19px; font-weight: 500; color: var(--accent); line-height: 1; }
+
+  /* ---------- FOOTER ---------- */
+  .footer {
+    margin-top: 56px;
+    padding-top: 22px;
+    border-top: 1px solid var(--hairline);
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--muted);
+  }
+  .footer p + p { margin-top: 6px; }
+  .footer .src { color: var(--faint); }
+  .footer-id {
+    margin-top: 14px;
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+
+  @media (min-width: 560px) {
+    .wrap { padding-left: 28px; padding-right: 28px; }
+    h2 { font-size: 28px; }
+    .change { padding: 20px 22px; }
+    .todo-list { padding: 4px 22px; }
+    .link-card { padding: 16px 22px; }
+  }
+  @media (max-width: 360px) {
+    .wrap { padding-left: 18px; padding-right: 18px; }
+    .chg-big { font-size: 20px; }
+    .amounts b { font-size: 15.5px; }
+    .nav a { font-size: 13.5px; padding: 10px 8px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="hero-badges">
+      <span class="blue">2026.12.21 기준</span>
+      <span>진우야놀자 · @j.woo.0416</span>
+    </div>
+    <h1>2027 예비 양띠맘<br>출산·양육 지원 <span class="num">총정리</span></h1>
+    <p class="hero-lede">2026년 12월 2일 국회를 통과한 2027년 예산 기준이에요. 확정된 것과 법 통과를 기다리는 것, 아직 안 정해진 것을 한눈에 구분해서 정리했어요.</p>
+
+    <div class="glance" aria-label="한눈에 보기">
+      <div>
+        <span class="pill ok">확정</span>
+        <b>6가지</b>
+        <small>시행 확정</small>
+      </div>
+      <div>
+        <span class="pill wait">예정</span>
+        <b>4가지</b>
+        <small>법 통과 대기</small>
+      </div>
+      <div>
+        <span class="pill tbd">미정</span>
+        <b>1가지</b>
+        <small>의결 결과에 따라</small>
+      </div>
+    </div>
+    <p class="legend">확정은 시행이 정해진 것, 예정은 예산은 잡혔지만 국회 법 통과가 남은 것, 미정은 의결 결과에 따라 달라지는 것이에요.</p>
+  </header>
+
+  <!-- ============ QUICK NAV ============ -->
+  <nav class="nav" aria-label="바로 가기">
+    <a href="#confirmed"><span>01</span>확정 6가지</a>
+    <a href="#pending"><span>02</span>예정·미정 5가지</a>
+    <a href="#checklist"><span>03</span>체크리스트</a>
+    <a href="#links"><span>04</span>공식 링크</a>
+  </nav>
+
+  <!-- ============ 01 CONFIRMED ============ -->
+  <section class="section" id="confirmed">
+    <p class="sec-label">01 <span>· 이미 확정된 변경</span></p>
+    <h2>확정된 것부터 볼게요<br>6가지예요</h2>
+    <p class="prose">이미 확정돼서 법이나 예산이 정해진 것들이에요. 언제부터 어떻게 바뀌는지 하나씩 확인해 두세요.</p>
+
+    <div class="changes">
+
+      <!-- 1 -->
+      <article class="change">
+        <div class="change-head">
+          <span class="chg-num">01</span>
+          <span class="pill ok">확정</span>
+        </div>
+        <h3 class="chg-title">아동수당, 10세 미만까지 받아요</h3>
+        <p class="chg-big">9세 미만 <span class="arrow">→</span> <span class="hl">10세 미만</span></p>
+        <p class="chg-desc">2027년 1월분부터 아동수당을 받는 나이가 9세 미만에서 10세 미만으로 넓어져요.</p>
+      </article>
+
+      <!-- 2 -->
+      <article class="change">
+        <div class="change-head">
+          <span class="chg-num">02</span>
+          <span class="pill ok">확정</span>
+        </div>
+        <h3 class="chg-title">1월 21일생부터는 신청 없이 자동 지급</h3>
+        <p class="chg-big"><span class="hl">1월 21일생</span>부터 자동</p>
+        <p class="chg-desc">2027년 1월 21일 이후에 태어난 아기는 아동수당과 첫만남이용권을 따로 신청하지 않아도 자동으로 받아요.</p>
+        <p class="warn"><strong>1월 1~20일생은 예외예요.</strong> 출생일을 포함해 60일 안에 복지로나 주민센터에서 직접 신청해야 해요.</p>
+      </article>
+
+      <!-- 3 -->
+      <article class="change">
+        <div class="change-head">
+          <span class="chg-num">03</span>
+          <span class="pill ok">확정</span>
+        </div>
+        <h3 class="chg-title">만 3세반도 유치원·어린이집 무상</h3>
+        <p class="chg-big">만 3세반 무상 확대<br>0~2세 보육료 <span class="hl">6% 인상</span></p>
+        <div class="mini-rows">
+          <div class="mini-row">
+            <span class="k">만 3세반 무상 확대</span>
+            <span class="v">예산 6,429억 원 · 시작 월은 아직 미정</span>
+          </div>
+          <div class="mini-row">
+            <span class="k">0~2세 보육료</span>
+            <span class="v">단가 6% 인상</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="change">
+        <div class="change-head">
+          <span class="chg-num">04</span>
+          <span class="pill ok">확정</span>
+        </div>
+        <h3 class="chg-title">임신 중에 받은 회사 출산지원금도 비과세</h3>
+        <p class="chg-big"><span class="hl">2027년 1월 1일 지급분</span>부터</p>
+        <p class="chg-desc">임신 중에 회사에서 받은 출산지원금도 이제 세금이 붙지 않아요. 2027년 1월 1일 지급분부터 적용돼요.</p>
+      </article>
+
+      <!-- 5 -->
+      <article class="change">
+        <div class="change-head">
+          <span class="chg-num">05</span>
+          <span class="pill ok">확정</span>
+        </div>
+        <h3 class="chg-title">프리랜서·1인 자영업자도 육아수당 150만 원</h3>
+        <p class="chg-big">월 50만 원 × 3개월 = <span class="hl">150만 원</span></p>
+        <p class="chg-desc">프리랜서와 1인 자영업자를 위한 육아수당이 생겨요. 2027년 6월부터 시행되고, 세부 요건은 나중에 발표돼요.</p>
+      </article>
+
+      <!-- 6 -->
+      <article class="change">
+        <div class="change-head">
+          <span class="chg-num">06</span>
+          <span class="pill ok">확정</span>
+        </div>
+        <h3 class="chg-title">출산전후휴가 급여, 무급 30일 상한 없이</h3>
+        <p class="chg-big">통상임금 <span class="hl">100%</span></p>
+        <p class="chg-desc">근로·자녀장려금을 받는 가구라면 무급 30일 상한 없이 출산전후휴가 급여를 통상임금의 100%로 받아요. 2027년 6월부터 시행돼요.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ 02 PENDING ============ -->
+  <section class="section" id="pending">
+    <p class="sec-label">02 <span>· 예정 · 미정 항목</span></p>
+    <h2>예산은 잡혔지만<br>국회 법 통과를 기다리는 것들</h2>
+    <p class="prose">[예정] 항목은 예산에 들어갔어도 근거 법이 국회를 통과해야 확정돼요. 통과 결과를 꼭 확인하세요.</p>
+
+    <div class="changes">
+
+      <!-- 7 -->
+      <article class="change">
+        <div class="change-head">
+          <span class="chg-num">07</span>
+          <span class="pill wait">예정</span>
+        </div>
+        <h3 class="chg-title">아이맞이지원금, 첫째 1,000만 원</h3>
+        <div class="amounts" aria-label="아이맞이지원금 금액">
+          <div><span>첫째</span><b>1,000만 원</b></div>
+          <div><span>둘째</span><b>1,200만 원</b></div>
+          <div><span>셋째 이상</span><b>1,500만 원</b></div>
+        </div>
+        <p class="amounts-note">우대지역이면 여기에 <strong>+500만 원</strong> 더 받아요.</p>
+        <p class="chg-desc">출생 후 1년 동안 분기마다 4번, 현금으로 나눠 받아요. 2027년 1~6월생은 지금 받는 첫만남이용권·부모급여를 먼저 받고, 7월 이후에 차액을 정산받아요.</p>
+        <p class="chg-note">예산은 확정됐고, 아동수당법 개정안이 국회 법사위·본회의 통과를 기다리고 있어요.</p>
+      </article>
+
+      <!-- 8 -->
+      <article class="change">
+        <div class="change-head">
+          <span class="chg-num">08</span>
+          <span class="pill wait">예정</span>
+        </div>
+        <h3 class="chg-title">아동기본수당, 2027년생부터 13세 미만 월 20만 원</h3>
+        <p class="chg-big"><span class="hl">월 20만 원</span> · 우대지역 월 30만 원</p>
+        <div class="split">
+          <div><span>2027년생 · 13세 미만</span><b>월 20만 원</b></div>
+          <div><span>2026년 이전 출생아</span><b>월 10만 원 그대로</b></div>
+        </div>
+        <p class="chg-desc">2027년에 태어난 아이부터 13세 미만까지 매달 받아요. 현금 10만 원과 지역화폐 10만 원으로 나눠 들어와요.</p>
+      </article>
+
+      <!-- 9 -->
+      <article class="change">
+        <div class="change-head">
+          <span class="chg-num">09</span>
+          <span class="pill wait">예정</span>
+        </div>
+        <h3 class="chg-title">0~1세, 집에서 키우면 월 30만 원 더</h3>
+        <p class="chg-big">가정보육 가산금 <span class="hl">월 30만 원</span></p>
+        <p class="chg-desc">0~1세를 어린이집에 보내지 않고 집에서 키우면 매달 30만 원을 더 받아요.</p>
+      </article>
+
+      <!-- 10 -->
+      <article class="change">
+        <div class="change-head">
+          <span class="chg-num">10</span>
+          <span class="pill wait">예정</span>
+        </div>
+        <h3 class="chg-title">우리아이자립펀드, 정부가 연 최대 120만 원 적립</h3>
+        <p class="chg-big">연 최대 <span class="hl">120만 원</span> 적립</p>
+        <p class="chg-desc">정부가 아이 몫으로 매년 최대 120만 원을 적립해 줘요. 예산 1,465억 원은 확정됐고, 출시 시기와 조건은 나중에 발표돼요.</p>
+      </article>
+
+      <!-- 11 -->
+      <article class="change">
+        <div class="change-head">
+          <span class="chg-num">11</span>
+          <span class="pill tbd">미정</span>
+        </div>
+        <h3 class="chg-title">경기도 산후조리비 50만&nbsp;원, 1~6월생까지 예산에</h3>
+        <p class="chg-big">1~6월생 <span class="hl">144억 원</span> 편성</p>
+        <p class="chg-desc">2027년 1~6월에 태어난 아기 몫으로 144억 원이 편성됐어요. 경기도의회 본예산 의결을 기다리고 있고, 7월생부터는 아직 미정이에요.</p>
+        <a class="chg-link" href="https://qscqsc119-arch.github.io/gyeonggi-sanhoojori-2027/" target="_blank" rel="noopener">경기도 산후조리비 자세히 보기 ↗</a>
+      </article>
+
+    </div>
+
+    <div class="note">
+      <strong>[예정] 항목은 지금 당장 받는 돈이 아니에요.</strong> 국회 본회의를 통과해야 확정되니, 통과 소식이 나오면 다시 확인해 보세요.
+    </div>
+  </section>
+
+  <!-- ============ 03 CHECKLIST ============ -->
+  <section class="section" id="checklist">
+    <p class="sec-label">03 <span>· 출생일·상황별 체크리스트</span></p>
+    <h2>우리 아기 출생일부터<br>하나씩 체크해 보세요</h2>
+    <p class="prose">확인한 항목은 왼쪽 동그라미를 눌러 체크해 두세요. 다시 들어와도 체크한 건 그대로 남아 있어요.</p>
+
+    <div class="progress-row">
+      <div class="progress-track" aria-hidden="true"><span class="progress-fill" id="progressFill"></span></div>
+      <p class="progress-text" aria-live="polite"><strong id="progressCount">0</strong> / 6 확인</p>
+    </div>
+
+    <ul class="todo-list">
+
+      <li class="todo" id="check1">
+        <button type="button" class="todo-check" data-item="check1" aria-label="1번 항목 체크" aria-pressed="false"><span class="box">✓</span></button>
+        <div class="todo-body">
+          <p class="todo-title">1월 1~20일생이면, 60일 안에 아동수당 직접 신청</p>
+          <p class="todo-desc">출생일을 포함해 60일 안에 복지로나 주민센터에서 신청해요.</p>
+          <div class="todo-tags"><span class="pill ok">확정</span></div>
+        </div>
+      </li>
+
+      <li class="todo" id="check2">
+        <button type="button" class="todo-check" data-item="check2" aria-label="2번 항목 체크" aria-pressed="false"><span class="box">✓</span></button>
+        <div class="todo-body">
+          <p class="todo-title">1월 21일생 이후면, 아동수당·첫만남이용권 자동 지급 확인</p>
+          <p class="todo-desc">따로 신청하지 않아도 자동으로 들어와요.</p>
+          <div class="todo-tags"><span class="pill ok">확정</span></div>
+        </div>
+      </li>
+
+      <li class="todo" id="check3">
+        <button type="button" class="todo-check" data-item="check3" aria-label="3번 항목 체크" aria-pressed="false"><span class="box">✓</span></button>
+        <div class="todo-body">
+          <p class="todo-title">1~6월생이면, 기존 수당 먼저 받고 7월 이후 차액 정산 대기</p>
+          <p class="todo-desc">첫만남이용권·부모급여를 먼저 받고, 아이맞이지원금 차액은 7월 이후에 정산받아요.</p>
+          <div class="todo-tags"><span class="pill wait">예정</span></div>
+        </div>
+      </li>
+
+      <li class="todo" id="check4">
+        <button type="button" class="todo-check" data-item="check4" aria-label="4번 항목 체크" aria-pressed="false"><span class="box">✓</span></button>
+        <div class="todo-body">
+          <p class="todo-title">0~1세 가정보육 vs 어린이집 등원 계획 점검</p>
+          <p class="todo-desc">집에서 키우면 월 30만 원 가산금이 붙어요.</p>
+          <div class="todo-tags"><span class="pill wait">예정</span></div>
+        </div>
+      </li>
+
+      <li class="todo" id="check5">
+        <button type="button" class="todo-check" data-item="check5" aria-label="5번 항목 체크" aria-pressed="false"><span class="box">✓</span></button>
+        <div class="todo-body">
+          <p class="todo-title">회사 출산지원금·프리랜서 육아수당 해당 여부 확인</p>
+          <p class="todo-desc">임신 중 받은 회사 출산지원금도 2027년 1월 1일 지급분부터 비과세예요. 프리랜서·1인 자영업자 육아수당은 6월 공고를 확인하세요.</p>
+          <div class="todo-tags"><span class="pill ok">확정</span></div>
+        </div>
+      </li>
+
+      <li class="todo" id="check6">
+        <button type="button" class="todo-check" data-item="check6" aria-label="6번 항목 체크" aria-pressed="false"><span class="box">✓</span></button>
+        <div class="todo-body">
+          <p class="todo-title">경기도 거주 시, 출생 12개월 안에 경기민원24 신청 확인</p>
+          <p class="todo-desc">산후조리비는 출생 12개월 안에 신청해요. 2027년 1~6월생 예산은 도의회 의결을 기다리고 있어요.</p>
+          <div class="todo-tags"><span class="pill tbd">미정</span></div>
+        </div>
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- ============ 04 LINKS ============ -->
+  <section class="section" id="links">
+    <p class="sec-label">04 <span>· 공식 신청·확인 링크</span></p>
+    <h2>신청과 확인은<br>공식 사이트에서</h2>
+    <p class="prose">신청 기간과 조건이 궁금하면 여기서 바로 확인하세요.</p>
+
+    <div class="links">
+      <a class="link-card" href="https://www.bokjiro.go.kr" target="_blank" rel="noopener">
+        <span class="link-main">
+          <b>복지로</b>
+          <small>아동수당 · 첫만남이용권 · 부모급여 신청</small>
+        </span>
+        <span class="link-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="link-card" href="https://www.gov.kr" target="_blank" rel="noopener">
+        <span class="link-main">
+          <b>정부24</b>
+          <small>행복출산 원스톱 등 정부 서비스 확인</small>
+        </span>
+        <span class="link-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="link-card" href="https://www.work24.go.kr" target="_blank" rel="noopener">
+        <span class="link-main">
+          <b>고용24</b>
+          <small>출산전후휴가 급여 · 육아수당 확인</small>
+        </span>
+        <span class="link-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="link-card" href="https://gg24.gg.go.kr" target="_blank" rel="noopener">
+        <span class="link-main">
+          <b>경기민원24</b>
+          <small>경기도 산후조리비 신청</small>
+        </span>
+        <span class="link-go" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p>이 페이지는 2026년 12월 21일 기준으로 정리했어요. [예정] 항목은 국회 법 통과 여부에 따라, [미정] 항목은 의결 결과에 따라 달라질 수 있어요.</p>
+    <p class="src">출처: 기획예산처 2027년 예산안, 보건복지부·고용노동부 발표, 국회·경기도·경기도의회 보도자료 (2026.12.21 기준)</p>
+    <p class="footer-id">진우야놀자 @j.woo.0416</p>
+  </footer>
+
+</div>
+
+<script>
+  (function () {
+    var todoChecks = document.querySelectorAll('.todo-check');
+
+    function updateProgress() {
+      var done = 0;
+      for (var k = 0; k < todoChecks.length; k++) {
+        if (todoChecks[k].getAttribute('aria-pressed') === 'true') done++;
+      }
+      var fill = document.getElementById('progressFill');
+      var count = document.getElementById('progressCount');
+      if (fill) fill.style.width = Math.round(done / todoChecks.length * 100) + '%';
+      if (count) count.textContent = done;
+    }
+
+    for (var t = 0; t < todoChecks.length; t++) {
+      (function (btn) {
+        var key = 'yangddi2027_' + btn.dataset.item;
+        var card = btn.closest('.todo');
+        var saved = null;
+        try { saved = localStorage.getItem(key); } catch (err) {}
+        if (saved === '1') {
+          btn.setAttribute('aria-pressed', 'true');
+          if (card) card.classList.add('is-done');
+        }
+        btn.addEventListener('click', function () {
+          var now = btn.getAttribute('aria-pressed') !== 'true';
+          btn.setAttribute('aria-pressed', now ? 'true' : 'false');
+          if (card) card.classList.toggle('is-done', now);
+          try { localStorage.setItem(key, now ? '1' : '0'); } catch (err) {}
+          updateProgress();
+        });
+      })(todoChecks[t]);
+    }
+    updateProgress();
+  })();
+</script>
+</body>
+</html>
