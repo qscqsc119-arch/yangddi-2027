@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="description" content="2027년부터 달라지는 결혼·출산·육아 지원금을 한눈에 정리했어요. 혼인지원금 100만 원, 아이맞이지원금 최대 2,000만 원, 아동기본수당 12세 이하 월 최대 30만 원까지 확정과 예정, 미정을 구분해서 담았어요.">
+<meta name="description" content="2027년부터 달라지는 결혼·출산·육아 지원금. 혼인지원금 100만 원부터 아이맞이지원금 최대 2,000만 원까지. 확정 7 · 예정 6 · 미정 1로 나눠서 정리했어요.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="진우야놀자">
-<meta property="og:title" content="2027년부터 달라지는 결혼·출산·육아 돈 총정리">
-<meta property="og:description" content="혼인지원금 100만 원부터 아이맞이지원금·아동기본수당까지. 확정과 예정을 한눈에 구분해서 정리했어요.">
+<meta property="og:title" content="2027년부터 달라지는 결혼·출산·육아 돈">
+<meta property="og:description" content="확정 7 · 예정 6 · 미정 1. 2027년 결혼·출산·육아 지원금을 그림으로 정리했어요.">
 <meta property="og:url" content="https://qscqsc119-arch.github.io/yangddi-2027/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="2027년부터 달라지는 결혼·출산·육아 돈 총정리">
-<meta name="twitter:description" content="확정 7가지 · 예정 6가지 · 미정 1가지. 2027년 결혼·출산·육아 지원금을 한눈에 확인하세요.">
-<title>2027년부터 달라지는 결혼·출산·육아 돈 총정리</title>
+<meta name="twitter:title" content="2027년부터 달라지는 결혼·출산·육아 돈">
+<meta name="twitter:description" content="확정 7 · 예정 6 · 미정 1. 2027년 결혼·출산·육아 지원금을 그림으로 정리했어요.">
+<title>2027년부터 달라지는 결혼·출산·육아 돈</title>
 <style>
   :root {
     color-scheme: light;
@@ -31,21 +31,22 @@
     --accent-ink: #0066CC;
     --accent-soft: rgba(0, 122, 255, 0.10);
     --green: #248A3D;
+    --green-bar: #34C759;
     --green-soft: rgba(52, 199, 89, 0.14);
     --orange: #B25000;
+    --orange-bar: #FF9500;
     --orange-soft: rgba(255, 149, 0, 0.14);
-    --red: #D70015;
-    --red-soft: rgba(255, 59, 48, 0.10);
+    --gray-bar: #C7C7CC;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
   body {
     background: var(--bg);
     color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans CJK KR", "Noto Sans KR", sans-serif;
     font-size: 16px;
     font-weight: 400;
-    line-height: 1.65;
+    line-height: 1.6;
     letter-spacing: -0.02em;
     word-break: keep-all;
     overflow-wrap: anywhere;
@@ -55,6 +56,7 @@
   }
   strong, b { font-weight: 600; color: var(--ink); }
   a { color: inherit; }
+  svg text { font-family: inherit; }
   .wrap {
     max-width: 660px;
     margin: 0 auto;
@@ -62,14 +64,9 @@
   }
 
   /* ---------- HERO ---------- */
-  .hero { padding: 48px 0 6px; text-align: center; }
-  .hero-badges {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px;
-  }
-  .hero-badges span {
+  .hero { padding: 44px 0 0; text-align: center; }
+  .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  .chip {
     display: inline-flex;
     align-items: center;
     min-height: 28px;
@@ -82,9 +79,9 @@
     letter-spacing: -0.01em;
     line-height: 1.3;
   }
-  .hero-badges span.blue { background: var(--accent-soft); color: var(--accent-ink); }
+  .chip.blue { background: var(--accent-soft); color: var(--accent-ink); }
   h1 {
-    margin-top: 18px;
+    margin-top: 16px;
     font-size: clamp(30px, 8.4vw, 40px);
     font-weight: 600;
     line-height: 1.24;
@@ -92,79 +89,58 @@
     text-wrap: balance;
   }
   h1 .num { color: var(--accent); }
-  .hero-lede {
-    margin: 18px auto 0;
-    max-width: 480px;
-    font-size: 17px;
-    line-height: 1.62;
+  .hero-sub {
+    margin: 14px auto 0;
+    max-width: 470px;
+    font-size: 15.5px;
+    line-height: 1.58;
     color: var(--muted);
     text-wrap: balance;
   }
-
-  /* ---------- GLANCE ---------- */
   .glance {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 8px;
     margin-top: 26px;
   }
-  .glance div {
+  .g {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 6px;
-    padding: 13px 6px 12px;
-    border-radius: 18px;
+    gap: 2px;
+    padding: 13px 4px 12px;
+    border-radius: 22px;
     background: var(--surface);
   }
-  .glance b {
-    font-size: 18px;
-    font-weight: 600;
-    letter-spacing: -0.02em;
-    line-height: 1.2;
+  .g b {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -0.04em;
   }
-  .glance small { font-size: 12px; color: var(--muted); line-height: 1.3; }
-  .legend {
-    margin: 12px auto 0;
-    max-width: 460px;
-    font-size: 13px;
-    line-height: 1.6;
-    color: var(--faint);
-    text-wrap: balance;
-  }
-  .hero-jump {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    margin: 16px auto 0;
-    padding: 13px 18px;
-    border-radius: 16px;
-    background: var(--accent-soft);
-    color: var(--accent-ink);
-    font-size: 14.5px;
-    font-weight: 600;
-    letter-spacing: -0.015em;
-    line-height: 1.4;
-    text-decoration: none;
-    text-wrap: balance;
-    transition: transform 120ms ease-out, background 150ms ease-out;
-  }
-  .hero-jump:active { transform: scale(0.98); background: rgba(0, 122, 255, 0.16); }
-  .hero-jump span { flex: 0 0 auto; font-size: 15px; line-height: 1; }
+  .g.ok b { color: var(--green); }
+  .g.wait b { color: var(--orange); }
+  .g.tbd b { color: var(--muted); }
+  .g small { font-size: 11.5px; line-height: 1.3; color: var(--muted); text-align: center; }
+  .ratio { display: flex; gap: 4px; height: 12px; margin-top: 10px; }
+  .ratio span { display: block; height: 100%; border-radius: 999px; }
+  .ratio .ok { flex: 7; background: var(--green-bar); }
+  .ratio .wait { flex: 6; background: var(--orange-bar); }
+  .ratio .tbd { flex: 1; background: var(--gray-bar); }
+  .ratio-cap { margin-top: 10px; font-size: 12.5px; color: var(--muted); }
 
   /* ---------- QUICK NAV ---------- */
   .nav {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 8px;
-    margin-top: 22px;
+    margin-top: 26px;
   }
   .nav a {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 7px;
+    gap: 6px;
     min-height: 46px;
     padding: 10px 12px;
     border-radius: 999px;
@@ -179,31 +155,22 @@
   }
   .nav a:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .nav a:active { transform: scale(0.97); background: var(--surface-press); }
-  .nav a span { flex: 0 0 auto; font-size: 12.5px; font-weight: 400; color: var(--faint); }
+  .nav a em { font-style: normal; font-size: 12px; font-weight: 400; color: var(--faint); }
 
   /* ---------- SECTION FRAME ---------- */
-  .section { margin-top: 54px; scroll-margin-top: 20px; }
-  .sec-label {
-    font-size: 14px;
-    font-weight: 500;
-    color: var(--accent-ink);
-    letter-spacing: -0.01em;
-  }
+  .section { margin-top: 58px; scroll-margin-top: 18px; }
+  .sec-label { font-size: 14px; font-weight: 600; color: var(--accent-ink); letter-spacing: -0.01em; }
   .sec-label span { color: var(--faint); font-weight: 400; }
   h2 {
     margin-top: 8px;
-    font-size: 26px;
+    font-size: clamp(25px, 6.8vw, 30px);
     font-weight: 600;
-    line-height: 1.32;
-    letter-spacing: -0.03em;
+    line-height: 1.3;
+    letter-spacing: -0.035em;
     text-wrap: balance;
   }
-  .prose {
-    margin-top: 14px;
-    font-size: 16px;
-    line-height: 1.7;
-    color: var(--body);
-  }
+  .lead { margin-top: 10px; font-size: 15.5px; line-height: 1.55; color: var(--body); text-wrap: pretty; }
+  .status-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
 
   /* ---------- PILLS ---------- */
   .pill {
@@ -223,140 +190,66 @@
   .pill.wait { background: var(--orange-soft); color: var(--orange); }
   .pill.tbd { background: #E5E5EA; color: var(--muted); }
 
-  /* ---------- CHANGE CARDS ---------- */
-  .changes {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin-top: 22px;
-  }
-  .change {
+  /* ---------- CARDS / DIAGRAMS ---------- */
+  .card {
+    margin-top: 16px;
     background: var(--surface);
-    border-radius: 22px;
-    padding: 18px 18px 18px;
+    border-radius: 24px;
+    padding: 18px 16px 16px;
   }
-  .change-head {
+  .card-head {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
+    flex-wrap: wrap;
+    gap: 8px 10px;
   }
-  .chg-num {
+  .card-head h3 { font-size: 19px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.3; }
+  .card-line { margin-top: 6px; font-size: 13.5px; color: var(--body); line-height: 1.5; }
+  .diagram { display: block; width: 100%; max-width: 430px; height: auto; margin: 14px auto 0; }
+  .card-cap { margin-top: 12px; font-size: 13px; color: var(--body); line-height: 1.5; }
+  .card-note { margin-top: 8px; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+  .card-note b { color: var(--body); font-weight: 600; }
+
+  .cap-rows { display: flex; flex-direction: column; gap: 6px; margin-top: 14px; }
+  .cap-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
     font-size: 13px;
-    font-weight: 500;
-    color: var(--faint);
-    letter-spacing: 0.01em;
-    line-height: 1.3;
-  }
-  .chg-title {
-    margin-top: 10px;
-    font-size: 18px;
-    font-weight: 600;
-    line-height: 1.42;
-    letter-spacing: -0.025em;
-    color: var(--ink);
-    text-wrap: balance;
-  }
-  .chg-big {
-    margin-top: 8px;
-    font-size: 22px;
-    font-weight: 600;
-    line-height: 1.3;
-    letter-spacing: -0.03em;
-    color: var(--ink);
-    text-wrap: balance;
-  }
-  .chg-big .hl { color: var(--accent); }
-  .chg-big .arrow { color: var(--faint); font-weight: 400; margin: 0 2px; }
-  .chg-desc {
-    margin-top: 7px;
-    font-size: 14.5px;
-    line-height: 1.62;
+    line-height: 1.45;
     color: var(--body);
   }
-  .chg-desc strong { color: var(--ink); }
+  .cap-row b {
+    display: inline-flex;
+    align-items: center;
+    min-height: 22px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .cap-row b.soft-blue { background: var(--accent-soft); color: var(--accent-ink); }
+  .cap-row b.soft-gray { background: var(--surface); color: var(--muted); }
+  .cap-row .ar { color: var(--faint); }
 
   .warn {
-    margin-top: 11px;
+    margin-top: 12px;
     padding: 12px 14px;
-    border-radius: 14px;
+    border-radius: 16px;
     background: #FFFFFF;
     box-shadow: inset 0 0 0 1px rgba(255, 149, 0, 0.40);
-    font-size: 14px;
-    line-height: 1.58;
+    font-size: 13.5px;
+    line-height: 1.55;
     color: var(--body);
   }
   .warn strong { color: var(--orange); }
-
-  .mini-rows {
-    display: flex;
-    flex-direction: column;
-    gap: 7px;
-    margin-top: 11px;
-  }
-  .mini-row {
-    background: #FFFFFF;
-    border-radius: 14px;
-    padding: 11px 13px;
-    line-height: 1.45;
-  }
-  .mini-row .k { display: block; font-size: 12.5px; color: var(--muted); line-height: 1.4; }
-  .mini-row .v { display: block; margin-top: 1px; font-size: 15px; font-weight: 600; letter-spacing: -0.015em; color: var(--ink); }
-  .mini-cap {
-    display: block;
-    margin-top: 12px;
-    font-size: 12.5px;
-    font-weight: 600;
-    color: var(--muted);
-    line-height: 1.45;
-    letter-spacing: -0.01em;
-  }
-
-  .amounts {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 7px;
-    margin-top: 11px;
-  }
-  .amounts div {
-    background: #FFFFFF;
-    border-radius: 14px;
-    padding: 12px 4px 11px;
-    text-align: center;
-    line-height: 1.3;
-  }
-  .amounts span { display: block; font-size: 12.5px; color: var(--muted); }
-  .amounts b { display: block; margin-top: 3px; font-size: 17px; font-weight: 600; letter-spacing: -0.025em; color: var(--ink); }
-  .amounts-note {
-    margin-top: 7px;
-    padding: 10px 13px;
-    border-radius: 14px;
-    background: #FFFFFF;
-    font-size: 13.5px;
-    line-height: 1.5;
-    color: var(--body);
-  }
-  .amounts-note strong { color: var(--accent-ink); }
-
-  .split {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 7px;
-    margin-top: 11px;
-  }
-  .split div {
-    background: #FFFFFF;
-    border-radius: 14px;
-    padding: 11px 12px;
-    line-height: 1.4;
-  }
-  .split span { display: block; font-size: 12.5px; color: var(--muted); }
-  .split b { display: block; margin-top: 2px; font-size: 15.5px; font-weight: 600; letter-spacing: -0.02em; color: var(--ink); }
-  .split small { display: block; margin-top: 2px; font-size: 12px; color: var(--muted); line-height: 1.4; }
-
-  .chg-link {
+  .src { margin-top: 12px; font-size: 12px; color: var(--faint); line-height: 1.5; }
+  .inline-link {
     display: inline-block;
-    margin-top: 11px;
+    margin-top: 10px;
     font-size: 14px;
     font-weight: 600;
     color: var(--accent-ink);
@@ -364,64 +257,107 @@
     border-bottom: 1px solid rgba(0, 102, 204, 0.35);
     line-height: 1.4;
   }
-  .chg-note {
-    margin-top: 11px;
-    padding-top: 10px;
-    border-top: 1px solid var(--hairline);
-    font-size: 13px;
-    line-height: 1.55;
-    color: var(--muted);
-  }
-
   .note {
     margin-top: 14px;
-    padding: 15px 18px;
-    border-radius: 16px;
+    padding: 14px 16px;
+    border-radius: 18px;
     background: #FFFFFF;
     border: 1px solid var(--hairline);
-    font-size: 14px;
-    line-height: 1.62;
+    font-size: 13.5px;
+    line-height: 1.55;
     color: var(--body);
   }
   .note strong { color: var(--ink); }
 
-  /* ---------- CHECKLIST ---------- */
-  .progress-row {
+  /* ---------- TILES ---------- */
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+  .tile {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border-radius: 22px;
+    padding: 14px 13px 14px;
+    min-width: 0;
+  }
+  .tile.wide, .tile.wide-sm { grid-column: 1 / -1; }
+  .tile-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+  .tile-icon {
+    flex: 0 0 auto;
+    width: 36px;
+    height: 36px;
+    border-radius: 12px;
+    background: #FFFFFF;
+    color: var(--accent);
     display: flex;
     align-items: center;
-    gap: 12px;
-    margin-top: 18px;
+    justify-content: center;
   }
-  .progress-track {
-    flex: 1;
-    height: 6px;
-    border-radius: 999px;
-    background: #E5E5EA;
-    overflow: hidden;
+  .tile-icon svg { width: 22px; height: 22px; display: block; }
+  .tile-icon.warm { color: var(--orange); }
+  .tile-icon.gray { color: var(--muted); }
+  .tile-big {
+    margin-top: 12px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+    color: var(--ink);
   }
-  .progress-fill {
-    display: block;
-    width: 0;
-    height: 100%;
-    border-radius: 999px;
-    background: var(--accent);
-    transition: width 220ms ease-out;
-  }
-  .progress-text {
-    flex: 0 0 auto;
+  .tile-big .u { font-size: 15px; font-weight: 600; letter-spacing: -0.02em; }
+  .tile-core {
+    margin-top: 6px;
     font-size: 13.5px;
-    font-weight: 500;
-    color: var(--muted);
-    white-space: nowrap;
+    font-weight: 600;
+    line-height: 1.42;
+    letter-spacing: -0.015em;
+    color: var(--ink);
   }
-  .progress-text strong { color: var(--ink); }
+  .tile-sub { margin-top: 3px; font-size: 12px; line-height: 1.45; color: var(--body); }
+  .tile-warn { margin-top: 6px; font-size: 11.5px; font-weight: 600; line-height: 1.4; color: var(--orange); }
+  .tile-tag {
+    margin-top: auto;
+    padding-top: 10px;
+    font-size: 11.5px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--muted);
+  }
+  .tile-note { margin-top: 3px; font-size: 11.5px; line-height: 1.4; color: var(--faint); }
+  .tile .diagram { margin-top: 12px; max-width: 100%; }
+  .tile .inline-link { margin-top: 8px; font-size: 13px; }
+
+  /* ---------- CHECKLIST ---------- */
+  .check-top { display: flex; align-items: center; gap: 14px; margin-top: 18px; }
+  .ring-box { position: relative; flex: 0 0 auto; width: 78px; height: 78px; }
+  .ring-box svg { display: block; width: 100%; height: 100%; }
+  .ring-bg { fill: none; stroke: #E5E5EA; stroke-width: 8; }
+  .ring-fill {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 8;
+    stroke-linecap: round;
+    transition: stroke-dashoffset 260ms ease-out;
+  }
+  .ring-num {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+  }
+  .ring-num b { font-size: 25px; font-weight: 700; letter-spacing: -0.04em; line-height: 1; }
+  .ring-num i { font-style: normal; font-size: 12px; font-weight: 500; color: var(--muted); margin-top: 7px; }
+  .check-txt { min-width: 0; }
+  .check-msg { font-size: 16px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.4; }
+  .check-sub { margin-top: 3px; font-size: 12.5px; color: var(--muted); line-height: 1.45; }
 
   .todo-list {
     list-style: none;
-    margin-top: 14px;
+    margin-top: 16px;
     background: var(--surface);
     border-radius: 24px;
-    padding: 4px 18px;
+    padding: 4px 16px;
   }
   .todo {
     display: flex;
@@ -435,7 +371,7 @@
     flex: 0 0 auto;
     width: 44px;
     height: 44px;
-    margin: -8px -8px -8px -9px;
+    margin: -9px -8px -9px -10px;
     border: none;
     background: transparent;
     padding: 0;
@@ -467,50 +403,48 @@
     color: #FFFFFF;
   }
   .todo-body { flex: 1; min-width: 0; }
-  .todo-title {
-    font-size: 15.5px;
-    font-weight: 600;
-    line-height: 1.46;
-    letter-spacing: -0.02em;
-    color: var(--ink);
-  }
+  .todo-title { font-size: 15.5px; font-weight: 600; line-height: 1.46; letter-spacing: -0.02em; color: var(--ink); }
   .todo.is-done .todo-title { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--hairline-strong); }
-  .todo-desc { margin-top: 3px; font-size: 13.5px; line-height: 1.56; color: var(--body); }
+  .todo-desc { margin-top: 3px; font-size: 13px; line-height: 1.5; color: var(--body); }
   .todo.is-done .todo-desc { color: var(--muted); }
   .todo-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
   .todo-tags .pill { min-height: 21px; padding: 2px 8px; font-size: 11.5px; }
 
   /* ---------- LINKS ---------- */
-  .links {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin-top: 22px;
-  }
-  .links-cap {
-    margin-top: 30px;
-    font-size: 14px;
-    font-weight: 600;
-    color: var(--ink);
-    letter-spacing: -0.015em;
-  }
+  .links { display: flex; flex-direction: column; gap: 10px; margin-top: 18px; }
+  .links-cap { margin-top: 28px; font-size: 14px; font-weight: 600; color: var(--ink); letter-spacing: -0.015em; }
   .link-card {
     display: flex;
     align-items: center;
-    justify-content: space-between;
     gap: 12px;
     min-height: 64px;
-    padding: 14px 18px;
-    border-radius: 18px;
+    padding: 13px 16px;
+    border-radius: 20px;
     background: var(--surface);
     text-decoration: none;
     transition: transform 120ms ease-out, background 150ms ease-out;
   }
   .link-card:active { transform: scale(0.98); background: var(--surface-press); }
-  .link-main { min-width: 0; }
-  .link-main b { display: block; font-size: 16.5px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.35; }
-  .link-main small { display: block; margin-top: 2px; font-size: 13px; color: var(--muted); line-height: 1.45; }
-  .link-go { flex: 0 0 auto; font-size: 19px; font-weight: 500; color: var(--accent); line-height: 1; }
+  .lchip {
+    flex: 0 0 auto;
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    background: #FFFFFF;
+    color: var(--accent-ink);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .lchip.ref { color: var(--muted); }
+  .lchip.ref svg { display: block; }
+  .link-main { flex: 1; min-width: 0; }
+  .link-main b { display: block; font-size: 16px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.35; }
+  .link-main small { display: block; margin-top: 2px; font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+  .link-go { flex: 0 0 auto; font-size: 18px; font-weight: 500; color: var(--accent); line-height: 1; }
 
   /* ---------- FOOTER ---------- */
   .footer {
@@ -518,30 +452,27 @@
     padding-top: 22px;
     border-top: 1px solid var(--hairline);
     font-size: 13px;
-    line-height: 1.7;
+    line-height: 1.65;
     color: var(--muted);
   }
   .footer p + p { margin-top: 6px; }
-  .footer .src { color: var(--faint); }
-  .footer-id {
-    margin-top: 14px;
-    font-size: 13.5px;
-    font-weight: 500;
-    color: var(--ink);
-    letter-spacing: -0.01em;
-  }
+  .footer .src-line { color: var(--faint); font-size: 12px; }
+  .footer-id { margin-top: 14px; font-size: 13.5px; font-weight: 500; color: var(--ink); letter-spacing: -0.01em; }
 
   @media (min-width: 560px) {
     .wrap { padding-left: 28px; padding-right: 28px; }
-    h2 { font-size: 28px; }
-    .change { padding: 20px 22px; }
+    .nav { grid-template-columns: repeat(5, 1fr); }
+    .nav a { font-size: 13px; padding: 10px 6px; }
+    .nav a:last-child:nth-child(odd) { grid-column: auto; }
+    .tiles { grid-template-columns: repeat(3, 1fr); }
+    .tile.wide-sm { grid-column: auto; }
+    .card { padding: 20px 22px 18px; }
     .todo-list { padding: 4px 22px; }
-    .link-card { padding: 16px 22px; }
+    .link-card { padding: 15px 20px; }
   }
   @media (max-width: 360px) {
     .wrap { padding-left: 18px; padding-right: 18px; }
-    .chg-big { font-size: 20px; }
-    .amounts b { font-size: 15.5px; }
+    .tile-big { font-size: 21px; }
     .nav a { font-size: 13.5px; padding: 10px 8px; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -555,193 +486,218 @@
 
   <!-- ============ HERO ============ -->
   <header class="hero">
-    <div class="hero-badges">
-      <span class="blue">2026.12.22 기준</span>
-      <span>진우야놀자 · @j.woo.0416</span>
+    <div class="chips">
+      <span class="chip blue">2026.12.22 기준</span>
+      <span class="chip">진우야놀자 · @j.woo.0416</span>
     </div>
-    <h1>2027년부터 달라지는<br>결혼·출산·육아 <span class="num">돈 총정리</span></h1>
-    <p class="hero-lede">결혼 앞둔 커플도, 예비 부모도, 아이 키우는 부모도 내 얘기만 골라 볼 수 있게 정리했어요. 2026년 12월 2일 국회를 통과한 2027년 예산과 12월 22일 인구전략위원회가 내놓은 「2027년 꼭 챙겨야 할 인구정책 22선」까지 담았어요.</p>
+    <h1>2027년부터 달라지는<br>결혼·출산·육아 <span class="num">돈</span></h1>
+    <p class="hero-sub">결혼 앞둔 커플도, 예비 부모도, 지금 애 키우는 집도.<br>내 얘기만 골라 보세요.</p>
 
-    <div class="glance" aria-label="한눈에 보기">
-      <div>
+    <div class="glance" role="group" aria-label="확정 7, 예정 6, 미정 1">
+      <div class="g ok">
         <span class="pill ok">확정</span>
-        <b>7가지</b>
+        <b>7</b>
         <small>시행 확정</small>
       </div>
-      <div>
+      <div class="g wait">
         <span class="pill wait">예정</span>
-        <b>6가지</b>
+        <b>6</b>
         <small>법·절차 대기</small>
       </div>
-      <div>
+      <div class="g tbd">
         <span class="pill tbd">미정</span>
-        <b>1가지</b>
-        <small>의결 결과에 따라</small>
+        <b>1</b>
+        <small>의결 결과 따라</small>
       </div>
     </div>
-    <p class="legend">확정은 시행이 정해진 것, 예정은 법 통과나 세부 절차를 기다리는 것, 미정은 의결 결과에 따라 달라지는 것이에요.</p>
-
-    <a class="hero-jump" href="#marriage">결혼 앞둔 커플이라면, 혼인지원금 100만 원 먼저 보기 <span aria-hidden="true">↓</span></a>
+    <div class="ratio" role="img" aria-label="전체 14개 중 확정 7, 예정 6, 미정 1">
+      <span class="ok"></span><span class="wait"></span><span class="tbd"></span>
+    </div>
+    <p class="ratio-cap">전체 14개 중 7개는 이미 확정이에요</p>
   </header>
 
   <!-- ============ QUICK NAV ============ -->
   <nav class="nav" aria-label="바로 가기">
-    <a href="#marriage"><span>01</span>혼인지원금</a>
-    <a href="#confirmed"><span>02</span>확정 7가지</a>
-    <a href="#pending"><span>03</span>예정·미정</a>
-    <a href="#checklist"><span>04</span>체크리스트</a>
-    <a href="#links"><span>05</span>공식 링크</a>
+    <a href="#marriage"><em>01</em>혼인지원금</a>
+    <a href="#confirmed"><em>02</em>확정 7</a>
+    <a href="#pending"><em>03</em>예정·미정</a>
+    <a href="#checklist"><em>04</em>체크리스트</a>
+    <a href="#links"><em>05</em>공식 링크</a>
   </nav>
 
   <!-- ============ 01 MARRIAGE ============ -->
   <section class="section" id="marriage">
     <p class="sec-label">01 <span>· 결혼 앞둔 커플</span></p>
     <h2>2027년에 혼인신고하면<br>현금 100만 원</h2>
-    <p class="prose">12월 22일 인구전략위원회가 「2027년 꼭 챙겨야 할 인구정책 22선」에서 새로 내놓은 혼인지원금이에요. 아직 법안을 기다리는 단계라, 확정 전에 꼭 확인할 포인트까지 같이 담았어요.</p>
-
-    <div class="changes">
-
-      <!-- 01 -->
-      <article class="change">
-        <div class="change-head">
-          <span class="chg-num">01</span>
-          <span class="pill wait">예정 · 법안 발의 중</span>
-        </div>
-        <h3 class="chg-title">혼인지원금, 2027년 혼인신고 부부에게 100만 원</h3>
-        <p class="chg-big">부부 합산 <span class="hl">100만 원</span></p>
-        <p class="chg-desc">2027년 1월 1일 이후 혼인신고한 부부라면 소득이나 나이와 상관없이 받아요. 1인당 50만 원씩, 부부가 합쳐 100만 원이에요.</p>
-        <div class="mini-rows">
-          <div class="mini-row">
-            <span class="k">대상</span>
-            <span class="v">2027년 1월 1일 이후 혼인신고한 부부</span>
-          </div>
-          <div class="mini-row">
-            <span class="k">조건</span>
-            <span class="v">소득 · 나이 상관없이 똑같이</span>
-          </div>
-          <div class="mini-row">
-            <span class="k">신청 · 지급</span>
-            <span class="v">2027년 7월부터 신청 · 하반기 지급, 1~6월 신고자도 소급</span>
-          </div>
-        </div>
-        <p class="mini-cap">2026년과 2027년, 혼인신고 시점에 따라 이렇게 달라요</p>
-        <div class="split">
-          <div><span>2026년 12월 31일까지 신고</span><b>2026년 연말정산<br>세액공제 1인당 최대 50만 원</b></div>
-          <div><span>2027년 1월 1일 이후 신고</span><b>현금 100만 원<br>하반기 신청 · 소급 지급</b></div>
-        </div>
-        <p class="chg-desc">2026년으로 끝나는 혼인세액공제는 소득세를 깎아 주는 방식이라, 세금을 낼 게 적은 외벌이·취준생은 100만 원을 다 못 챙겼어요. 혼인지원금은 현금이라 누구나 100만 원을 다 받아요.</p>
-        <p class="warn"><strong>아직 법이 확정된 건 아니에요.</strong> 지급 근거인 건강가정기본법 개정안이 2026년 10월 29일 발의돼 국회 논의 중이에요. 대상과 신청 절차도 아직 정해지지 않았어요.</p>
-        <p class="chg-note">근거 자료: 성평등가족부 보도설명자료(2026.11.11) · 인구전략위원회 「2027년 꼭 챙겨야 할 인구정책 22선」(2026.12.22)</p>
-        <a class="chg-link" href="https://www.yna.co.kr/view/AKR20261222104900530" target="_blank" rel="noopener">연합뉴스 2026.12.22 보도 보기 ↗</a>
-      </article>
-
+    <div class="status-row">
+      <span class="pill wait">예정 · 법안 발의 중</span>
     </div>
+    <p class="lead">12월 22일 인구전략위원회에서 새로 나왔어요. 2027년 1월 1일 이후 혼인신고한 부부면 소득·나이 상관없이 똑같아요.</p>
+
+    <svg class="diagram" viewBox="0 0 340 192" role="img" aria-label="2026년 12월 31일까지 신고하면 세액공제 1인당 최대 50만 원 × 2, 세금 낼 게 있어야 유리. 2027년 1월 1일 이후 신고하면 현금 100만 원, 누구나 똑같이.">
+      <!-- 2026 -->
+      <rect x="0" y="0" width="160" height="184" rx="20" fill="#F5F5F7"/>
+      <text x="16" y="29" font-size="21" font-weight="700" fill="#1D1D1F" letter-spacing="-0.5">2026년</text>
+      <text x="16" y="47" font-size="10.5" fill="#6E6E73">12월 31일까지 신고</text>
+      <text x="16" y="75" font-size="11.5" font-weight="600" fill="#6E6E73">세액공제</text>
+      <text x="16" y="98" font-size="12" fill="#424245">1인당 최대</text>
+      <text x="16" y="120" font-size="20" font-weight="700" fill="#1D1D1F" letter-spacing="-0.5">50만 원 × 2</text>
+      <line x1="16" y1="152" x2="144" y2="152" stroke="#D2D2D7" stroke-width="1"/>
+      <text x="16" y="170" font-size="10.5" fill="#6E6E73">세금 낼 게 있어야 유리</text>
+
+      <!-- 2027 -->
+      <rect x="180" y="0" width="160" height="184" rx="20" fill="#EAF4FF" stroke="#B3D7FF" stroke-width="1"/>
+      <text x="196" y="29" font-size="21" font-weight="700" fill="#0066CC" letter-spacing="-0.5">2027년</text>
+      <text x="196" y="47" font-size="10.5" fill="#0066CC">1월 1일 이후 신고</text>
+      <text x="196" y="75" font-size="11.5" font-weight="600" fill="#0066CC">현금</text>
+      <text x="196" y="121" font-size="23" font-weight="700" fill="#0066CC" letter-spacing="-0.5">100만 원</text>
+      <text x="196" y="140" font-size="11" fill="#0066CC">1인당 50만 × 2</text>
+      <line x1="196" y1="152" x2="324" y2="152" stroke="#B3D7FF" stroke-width="1"/>
+      <text x="196" y="170" font-size="10.5" fill="#0066CC">누구나 똑같이</text>
+
+      <!-- VS -->
+      <circle cx="170" cy="94" r="15" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.5"/>
+      <text x="170" y="98" text-anchor="middle" font-size="10" font-weight="700" fill="#6E6E73">VS</text>
+    </svg>
+
+    <div class="cap-rows">
+      <p class="cap-row"><b class="soft-gray">세액공제</b> 소득세를 깎아 줌 <span class="ar">→</span> 세금 낼 게 적으면 덜 받음</p>
+      <p class="cap-row"><b class="soft-blue">혼인지원금</b> 현금 100만 원 <span class="ar">→</span> 누구나 똑같이</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <h3>신청 · 지급 순서</h3>
+      </div>
+      <svg class="diagram" viewBox="0 0 340 130" role="img" aria-label="2027년 1월 1일 혼인신고, 2027년 7월 신청 시작, 하반기 현금 입금. 1~6월 신고분도 소급 지급.">
+        <path d="M58 68 Q170 2 282 68" fill="none" stroke="#007AFF" stroke-width="1.5" stroke-dasharray="4 5" opacity="0.6"/>
+        <text x="170" y="17" text-anchor="middle" font-size="11" font-weight="600" fill="#0066CC">1~6월 신고분도 소급 지급</text>
+
+        <line x1="26" y1="74" x2="304" y2="74" stroke="#D2D2D7" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M298 67 L309 74 L298 81" fill="none" stroke="#86868B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <circle cx="58" cy="74" r="8" fill="#007AFF"/>
+        <circle cx="170" cy="74" r="8" fill="#007AFF"/>
+        <circle cx="282" cy="74" r="8" fill="#007AFF"/>
+
+        <text x="58" y="101" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1D1F">2027.1.1</text>
+        <text x="58" y="119" text-anchor="middle" font-size="11" fill="#6E6E73">혼인신고</text>
+
+        <text x="170" y="101" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1D1F">2027.7</text>
+        <text x="170" y="119" text-anchor="middle" font-size="11" fill="#6E6E73">신청 시작</text>
+
+        <text x="282" y="101" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D1D1F">하반기</text>
+        <text x="282" y="119" text-anchor="middle" font-size="11" fill="#6E6E73">현금 입금</text>
+      </svg>
+    </div>
+
+    <p class="warn"><strong>아직 법 확정은 아니에요.</strong> 지급 근거인 건강가정기본법 개정안이 2026년 10월 29일 발의돼 국회 논의 중이에요. 대상·신청 절차도 아직 안 정해졌어요.</p>
+    <p class="src">근거: 성평등가족부 보도설명자료(2026.11.11) · 인구전략위원회 「2027년 꼭 챙겨야 할 인구정책 22선」(2026.12.22)</p>
+    <a class="inline-link" href="https://www.yna.co.kr/view/AKR20261222104900530" target="_blank" rel="noopener">연합뉴스 2026.12.22 보도 보기 ↗</a>
   </section>
 
   <!-- ============ 02 CONFIRMED ============ -->
   <section class="section" id="confirmed">
-    <p class="sec-label">02 <span>· 이미 확정된 변경</span></p>
-    <h2>확정된 것부터 볼게요<br>7가지예요</h2>
-    <p class="prose">이미 확정돼서 법이나 예산이 정해진 것들이에요. 언제부터 어떻게 바뀌는지 하나씩 확인해 두세요.</p>
+    <p class="sec-label">02 <span>· 이미 확정</span></p>
+    <h2>확정된 것 7가지</h2>
+    <p class="lead">법이나 예산이 이미 정해진 것들이에요.</p>
 
-    <div class="changes">
+    <div class="tiles">
 
-      <!-- 02 -->
-      <article class="change">
-        <div class="change-head">
-          <span class="chg-num">02</span>
+      <!-- 아동수당 -->
+      <article class="tile">
+        <div class="tile-top">
+          <span class="tile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7.5" r="3"/><path d="M5.5 19.5c.7-3.6 3.1-5.4 6.5-5.4s5.8 1.8 6.5 5.4"/></svg>
+          </span>
           <span class="pill ok">확정</span>
         </div>
-        <h3 class="chg-title">아동수당, 10세 미만까지 받아요</h3>
-        <p class="chg-big">9세 미만 <span class="arrow">→</span> <span class="hl">10세 미만</span></p>
-        <p class="chg-desc">2027년 1월분부터 아동수당을 받는 나이가 9세 미만에서 10세 미만으로 넓어져요.</p>
+        <p class="tile-big">10세 미만</p>
+        <p class="tile-core">아동수당 9세 → 10세</p>
+        <p class="tile-tag">2027년 1월분부터</p>
       </article>
 
-      <!-- 03 -->
-      <article class="change">
-        <div class="change-head">
-          <span class="chg-num">03</span>
+      <!-- 자동 지급 -->
+      <article class="tile">
+        <div class="tile-top">
+          <span class="tile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.2 2.8 5.2 13.2h5.2l-.8 8 8-10.4h-5.2l.8-8z"/></svg>
+          </span>
           <span class="pill ok">확정</span>
         </div>
-        <h3 class="chg-title">1월 21일생부터는 신청 없이 자동 지급</h3>
-        <p class="chg-big"><span class="hl">1월 21일생</span>부터 자동</p>
-        <p class="chg-desc">2027년 1월 21일 이후에 태어난 아기는 아동수당과 첫만남이용권을 따로 신청하지 않아도 자동으로 받아요.</p>
-        <p class="warn"><strong>1월 1~20일생은 예외예요.</strong> 출생일을 포함해 60일 안에 복지로나 주민센터에서 직접 신청해야 해요.</p>
+        <p class="tile-big">1월 21일<span class="u">생부터</span></p>
+        <p class="tile-core">아동수당·첫만남이용권 신청 없이 자동</p>
+        <p class="tile-warn">1월 1~20일생은 60일 안에 직접 신청</p>
+        <p class="tile-tag">2027.1.21 이후 출생아</p>
       </article>
 
-      <!-- 04 -->
-      <article class="change">
-        <div class="change-head">
-          <span class="chg-num">04</span>
+      <!-- 만 3세반 무상 -->
+      <article class="tile">
+        <div class="tile-top">
+          <span class="tile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9.6 12 5.2l9.5 4.4L12 14 2.5 9.6z"/><path d="M6.5 11.6v4.6c0 1.6 2.4 2.8 5.5 2.8s5.5-1.2 5.5-2.8v-4.6"/></svg>
+          </span>
           <span class="pill ok">확정</span>
         </div>
-        <h3 class="chg-title">만 3세반도 유치원·어린이집 무상</h3>
-        <p class="chg-big">만 3세반 무상 확대<br>0~2세 보육료 <span class="hl">6% 인상</span></p>
-        <div class="mini-rows">
-          <div class="mini-row">
-            <span class="k">만 3세반 무상 확대</span>
-            <span class="v">예산 6,429억 원 · 시작 월은 아직 미정</span>
-          </div>
-          <div class="mini-row">
-            <span class="k">0~2세 보육료</span>
-            <span class="v">단가 6% 인상</span>
-          </div>
-        </div>
+        <p class="tile-big">만 3세반</p>
+        <p class="tile-core">유치원·어린이집 무상 확대</p>
+        <p class="tile-sub">0~2세 보육료 6% 인상</p>
+        <p class="tile-tag">예산 6,429억 · 시작 월 미정</p>
       </article>
 
-      <!-- 05 -->
-      <article class="change">
-        <div class="change-head">
-          <span class="chg-num">05</span>
+      <!-- 비과세 -->
+      <article class="tile">
+        <div class="tile-top">
+          <span class="tile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5-2 1.5z"/><path d="M9.2 8.2h5.6M9.2 12h5.6"/></svg>
+          </span>
           <span class="pill ok">확정</span>
         </div>
-        <h3 class="chg-title">임신 중에 받은 회사 출산지원금도 비과세</h3>
-        <p class="chg-big"><span class="hl">2027년 1월 1일 지급분</span>부터</p>
-        <p class="chg-desc">임신 중에 회사에서 받은 출산지원금도 이제 세금이 붙지 않아요. 2027년 1월 1일 지급분부터 적용돼요.</p>
+        <p class="tile-big">세금 0원</p>
+        <p class="tile-core">임신 중 회사 출산지원금</p>
+        <p class="tile-tag">2027.1.1 지급분부터 비과세</p>
       </article>
 
-      <!-- 06 -->
-      <article class="change">
-        <div class="change-head">
-          <span class="chg-num">06</span>
+      <!-- 프리랜서 육아수당 -->
+      <article class="tile">
+        <div class="tile-top">
+          <span class="tile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="10.5" rx="2"/><path d="M2.5 19h19"/></svg>
+          </span>
           <span class="pill ok">확정</span>
         </div>
-        <h3 class="chg-title">프리랜서·1인 자영업자도 육아수당 150만 원</h3>
-        <p class="chg-big">월 50만 원 × 3개월 = <span class="hl">150만 원</span></p>
-        <p class="chg-desc">프리랜서와 1인 자영업자를 위한 육아수당이 생겨요. 2027년 6월부터 시행되고, 세부 요건은 나중에 정해져요.</p>
+        <p class="tile-big">150만 원</p>
+        <p class="tile-core">월 50만 × 3개월</p>
+        <p class="tile-sub">프리랜서 · 1인 자영업자</p>
+        <p class="tile-tag">2027년 6월 시행 · 세부 요건은 나중</p>
       </article>
 
-      <!-- 07 -->
-      <article class="change">
-        <div class="change-head">
-          <span class="chg-num">07</span>
+      <!-- 출산전후휴가 -->
+      <article class="tile">
+        <div class="tile-top">
+          <span class="tile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15.5" rx="2.5"/><path d="M4 10.5h16M8.5 3.2v3.2M15.5 3.2v3.2"/></svg>
+          </span>
           <span class="pill ok">확정</span>
         </div>
-        <h3 class="chg-title">출산전후휴가 급여, 무급 30일 상한 없이</h3>
-        <p class="chg-big">통상임금 <span class="hl">100%</span></p>
-        <p class="chg-desc">근로·자녀장려금을 받는 가구라면 무급 30일 상한 없이 출산전후휴가 급여를 통상임금의 100%로 받아요. 2027년 6월부터 시행돼요.</p>
+        <p class="tile-big">100%</p>
+        <p class="tile-core">출산전후휴가 급여</p>
+        <p class="tile-sub">통상임금 그대로 · 무급 30일 상한 없이</p>
+        <p class="tile-tag">2027년 6월 · 근로·자녀장려금 가구</p>
       </article>
 
-      <!-- 08 -->
-      <article class="change">
-        <div class="change-head">
-          <span class="chg-num">08</span>
+      <!-- 방과후 이용권 (wide) -->
+      <article class="tile wide">
+        <div class="tile-top">
+          <span class="tile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5A2.5 2.5 0 0 1 7 2.5h12.5V19H7a2.5 2.5 0 0 0-2.5 2.5z"/><path d="M4.5 19a2.5 2.5 0 0 1 2.5-2.5h12.5"/></svg>
+          </span>
           <span class="pill ok">확정</span>
         </div>
-        <h3 class="chg-title">초등 방과후 프로그램 이용권, 3·4학년까지</h3>
-        <p class="chg-big">초3 <span class="arrow">→</span> <span class="hl">초3·4학년</span></p>
-        <p class="chg-desc">2027년 3월 새 학년부터 초등학교 4학년도 방과후 프로그램 이용권을 받아요. 학교 안 방과후 프로그램 수강료로 1년에 50만 원 상당을 써요.</p>
-        <div class="mini-rows">
-          <div class="mini-row">
-            <span class="k">지원 내용</span>
-            <span class="v">연 50만 원 상당 방과후 수강료</span>
-          </div>
-          <div class="mini-row">
-            <span class="k">대상</span>
-            <span class="v">2027학년도 초 3·4학년 (지금 초 2·3학년)</span>
-          </div>
-        </div>
-        <p class="chg-note">시도교육청 예산과 세부 기준에 따라 지원 방식이 조금씩 달라질 수 있어요.</p>
+        <p class="tile-big">초 3·4학년</p>
+        <p class="tile-core">방과후 프로그램 이용권</p>
+        <p class="tile-sub">연 50만 원 상당 수강료 · 2027년 3월 새 학년부터</p>
+        <p class="tile-tag">지금 초 2·3학년이 대상 · 시도교육청 예산·기준에 따라 조금씩 다를 수 있어요</p>
       </article>
 
     </div>
@@ -750,106 +706,197 @@
   <!-- ============ 03 PENDING ============ -->
   <section class="section" id="pending">
     <p class="sec-label">03 <span>· 예정 · 미정 항목</span></p>
-    <h2>법과 절차를 기다리는<br>5가지, 미정 1가지</h2>
-    <p class="prose">예산은 잡혔어도 법이 국회를 통과하거나 세부 절차가 마련돼야 확정되는 항목이에요. [미정] 항목은 의결 결과에 따라 달라져요.</p>
+    <h2>법 기다리는 5가지,<br>아직 미정 1가지</h2>
+    <p class="lead">혼인지원금 말고, 법·절차를 기다리는 5가지와 미정 1가지예요.</p>
 
-    <div class="changes">
+    <!-- 아이맞이지원금 -->
+    <article class="card">
+      <div class="card-head">
+        <h3>아이맞이지원금</h3>
+        <span class="pill wait">예정 · 법안 대기</span>
+      </div>
+      <p class="card-line">출생 후 1년 동안 분기마다 4번, 현금으로 나눠 받아요.</p>
 
-      <!-- 09 -->
-      <article class="change">
-        <div class="change-head">
-          <span class="chg-num">09</span>
+      <svg class="diagram" viewBox="0 0 340 168" role="img" aria-label="아이맞이지원금. 기본지역 첫째 1,000만 원, 둘째 1,200만 원, 셋째 이상 1,500만 원. 우대지역 셋째 이상은 최대 2,000만 원.">
+        <text x="0" y="12" font-size="11" font-weight="600" fill="#6E6E73">기본지역</text>
+
+        <rect x="64" y="20" width="82" height="24" rx="8" fill="#007AFF"/>
+        <text x="0" y="36.5" font-size="12" font-weight="500" fill="#1D1D1F">첫째</text>
+        <text x="236" y="36.5" font-size="12.5" font-weight="700" fill="#1D1D1F">1,000만 원</text>
+
+        <rect x="64" y="50" width="98" height="24" rx="8" fill="#007AFF"/>
+        <text x="0" y="66.5" font-size="12" font-weight="500" fill="#1D1D1F">둘째</text>
+        <text x="236" y="66.5" font-size="12.5" font-weight="700" fill="#1D1D1F">1,200만 원</text>
+
+        <rect x="64" y="80" width="123" height="24" rx="8" fill="#007AFF"/>
+        <text x="0" y="96.5" font-size="12" font-weight="500" fill="#1D1D1F">셋째 이상</text>
+        <text x="236" y="96.5" font-size="12.5" font-weight="700" fill="#1D1D1F">1,500만 원</text>
+
+        <text x="0" y="124" font-size="11" font-weight="600" fill="#B25000">우대지역 +500만 원</text>
+
+        <rect x="64" y="134" width="164" height="24" rx="8" fill="#FF9500"/>
+        <text x="0" y="150.5" font-size="12" font-weight="500" fill="#1D1D1F">셋째 이상</text>
+        <text x="232" y="150.5" font-size="12.5" font-weight="700" fill="#B25000">최대 2,000만 원</text>
+      </svg>
+
+      <p class="card-note">예산은 확정. <b>아동수당법 개정안</b>이 국회 법사위·본회의 통과를 기다리고 있어요.</p>
+      <p class="card-note">2027년 1~6월생은 첫만남이용권·부모급여 먼저 받고, 7월 이후 차액을 정산받아요.</p>
+    </article>
+
+    <!-- 아동기본수당 -->
+    <article class="card">
+      <div class="card-head">
+        <h3>아동기본수당</h3>
+        <span class="pill wait">예정 · 법안 대기</span>
+      </div>
+      <p class="card-line">12세 이하 아이에 매달. 현금 반, 지역화폐 반.</p>
+
+      <svg class="diagram" viewBox="0 0 340 197" role="img" aria-label="아동기본수당. 기본지역 월 20만 원(현금 10만, 지역화폐 10만), 우대지역 월 30만 원(현금 15만, 지역화폐 15만). 0~1세 가정보육이면 30만 원이 더해져 기본지역 월 50만 원, 우대지역 월 60만 원.">
+        <defs>
+          <clipPath id="cb1"><rect x="50" y="18" width="63.4" height="27" rx="9"/></clipPath>
+          <clipPath id="cb2"><rect x="50" y="51" width="95" height="27" rx="9"/></clipPath>
+          <clipPath id="cb3"><rect x="50" y="130" width="158.4" height="27" rx="9"/></clipPath>
+          <clipPath id="cb4"><rect x="50" y="163" width="190" height="27" rx="9"/></clipPath>
+        </defs>
+
+        <text x="0" y="11" font-size="11" font-weight="600" fill="#6E6E73">12세 이하 아동기본수당</text>
+
+        <text x="0" y="36" font-size="11.2" font-weight="500" fill="#1D1D1F">기본지역</text>
+        <g clip-path="url(#cb1)">
+          <rect x="50" y="18" width="31.7" height="27" fill="#007AFF"/>
+          <rect x="81.7" y="18" width="31.7" height="27" fill="#34C759"/>
+        </g>
+        <text x="248" y="36.5" font-size="13" font-weight="700" fill="#1D1D1F">월 20만 원</text>
+
+        <text x="0" y="69" font-size="11.2" font-weight="500" fill="#1D1D1F">우대지역</text>
+        <g clip-path="url(#cb2)">
+          <rect x="50" y="51" width="47.5" height="27" fill="#007AFF"/>
+          <rect x="97.5" y="51" width="47.5" height="27" fill="#34C759"/>
+        </g>
+        <text x="248" y="69.5" font-size="13" font-weight="700" fill="#1D1D1F">월 30만 원</text>
+
+        <rect x="50" y="88" width="9" height="9" rx="2.5" fill="#007AFF"/>
+        <text x="64" y="96.5" font-size="10.5" fill="#6E6E73">현금</text>
+        <rect x="96" y="88" width="9" height="9" rx="2.5" fill="#34C759"/>
+        <text x="110" y="96.5" font-size="10.5" fill="#6E6E73">지역화폐</text>
+        <rect x="166" y="88" width="9" height="9" rx="2.5" fill="#FF9500"/>
+        <text x="180" y="96.5" font-size="10.5" fill="#6E6E73">가정보육 가산금</text>
+
+        <text x="1" y="122" font-size="11.5" font-weight="700" fill="#B25000">0~1세 가정보육이면 +30만</text>
+
+        <text x="0" y="148" font-size="11.2" font-weight="500" fill="#1D1D1F">기본지역</text>
+        <g clip-path="url(#cb3)">
+          <rect x="50" y="130" width="31.7" height="27" fill="#007AFF"/>
+          <rect x="81.7" y="130" width="31.7" height="27" fill="#34C759"/>
+          <rect x="113.4" y="130" width="95" height="27" fill="#FF9500"/>
+        </g>
+        <text x="160.9" y="147.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">+30만</text>
+        <text x="248" y="148.5" font-size="13" font-weight="700" fill="#1D1D1F">월 50만 원</text>
+
+        <text x="0" y="181" font-size="11.2" font-weight="500" fill="#1D1D1F">우대지역</text>
+        <g clip-path="url(#cb4)">
+          <rect x="50" y="163" width="47.5" height="27" fill="#007AFF"/>
+          <rect x="97.5" y="163" width="47.5" height="27" fill="#34C759"/>
+          <rect x="145" y="163" width="95" height="27" fill="#FF9500"/>
+        </g>
+        <text x="192.5" y="180.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">+30만</text>
+        <text x="248" y="181.5" font-size="13" font-weight="700" fill="#1D1D1F">월 60만 원</text>
+      </svg>
+
+      <p class="card-note">아동수당법 개정안이 국회를 통과하면 시행돼요. 2027년생부터 12세 이하, 이미 태어난 아이는 해마다 한 살씩 넓어져요.</p>
+    </article>
+
+    <!-- 나머지 예정 3 + 미정 1 -->
+    <div class="tiles">
+
+      <article class="tile">
+        <div class="tile-top">
+          <span class="tile-icon warm" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/></svg>
+          </span>
           <span class="pill wait">예정</span>
         </div>
-        <h3 class="chg-title">아이맞이지원금, 첫째 1,000만 원</h3>
-        <div class="amounts" aria-label="아이맞이지원금 금액">
-          <div><span>첫째</span><b>1,000만 원</b></div>
-          <div><span>둘째</span><b>1,200만 원</b></div>
-          <div><span>셋째 이상</span><b>1,500만 원</b></div>
-        </div>
-        <p class="amounts-note">우대지역이면 여기에 <strong>+500만 원</strong> 더 받아요. 셋째 이상은 최대 <strong>2,000만 원</strong>이에요.</p>
-        <p class="chg-desc">출생 후 1년 동안 분기마다 4번, 현금으로 나눠 받아요. 2027년 1~6월생은 지금 받는 첫만남이용권·부모급여를 먼저 받고, 7월 이후에 차액을 정산받아요.</p>
-        <p class="chg-note">예산은 확정됐고, 아동수당법 개정안이 국회 법사위·본회의 통과를 기다리고 있어요.</p>
+        <p class="tile-big">+30만</p>
+        <p class="tile-core">0~1세, 집에서 키우면</p>
+        <p class="tile-sub">아동기본수당에 매달 더해요</p>
+        <p class="tile-tag">기본 50만 · 우대 60만</p>
       </article>
 
-      <!-- 10 -->
-      <article class="change">
-        <div class="change-head">
-          <span class="chg-num">10</span>
+      <article class="tile">
+        <div class="tile-top">
+          <span class="tile-icon warm" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-8"/><path d="M12 13c0-3 2.5-5 6-5 0 3.2-2.5 5-6 5z"/><path d="M12 15c0-2.4-2-4-5-4 0 2.6 2 4 5 4z"/></svg>
+          </span>
           <span class="pill wait">예정</span>
         </div>
-        <h3 class="chg-title">아동기본수당, 12세 이하 월 최대 30만 원</h3>
-        <p class="chg-big">12세 이하 <span class="hl">월 최대 30만 원</span></p>
-        <div class="split">
-          <div><span>기본지역</span><b>월 20만 원</b><small>현금 10 + 지역화폐 10</small></div>
-          <div><span>우대지역</span><b>월 30만 원</b><small>현금 15 + 지역화폐 15</small></div>
-        </div>
-        <p class="chg-desc">2027년에 태어난 아이부터 12세 이하까지 매달 받아요. 현금과 지역화폐로 절반씩 나눠 들어와요.</p>
-        <p class="chg-note">이미 태어난 아이는 해마다 대상이 한 살씩 넓어져요. 2027년에는 10세 미만까지 받아요. 아동수당법 개정안이 국회를 통과하면 시행돼요.</p>
+        <p class="tile-big">연 120만</p>
+        <p class="tile-core">우리아이자립펀드</p>
+        <p class="tile-sub">정부가 아이 몫으로 적립</p>
+        <p class="tile-tag">예산 1,465억 확정 · 출시 시기·조건 미정</p>
       </article>
 
-      <!-- 11 -->
-      <article class="change">
-        <div class="change-head">
-          <span class="chg-num">11</span>
+      <article class="tile wide-sm">
+        <div class="tile-top">
+          <span class="tile-icon warm" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8.5L12 4l8 4.5V21"/><path d="M9.5 21v-5h5v5"/><path d="M12 9v4M10 11h4"/></svg>
+          </span>
           <span class="pill wait">예정</span>
         </div>
-        <h3 class="chg-title">0~1세, 집에서 키우면 월 30만 원 더</h3>
-        <p class="chg-big">가정보육 가산금 <span class="hl">월 30만 원</span></p>
-        <p class="chg-desc">0~1세를 어린이집에 보내지 않고 집에서 키우면 아동기본수당에 매달 30만 원을 더 받아요. 기본지역이면 0~1세에 월 50만 원, 우대지역이면 월 60만 원이에요.</p>
+        <p class="tile-big">운영비</p>
+        <p class="tile-core">인구감소지역 공공산후조리원</p>
+        <p class="tile-sub">일부를 지방소멸대응기금으로 지원</p>
+        <p class="tile-tag">2027년 1월 목표 · 인구감소지역만 · 지역별 투자계획에 따라 규모가 달라요</p>
       </article>
 
-      <!-- 12 -->
-      <article class="change">
-        <div class="change-head">
-          <span class="chg-num">12</span>
-          <span class="pill wait">예정</span>
+      <article class="tile wide">
+        <div class="tile-top">
+          <span class="tile-icon gray" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 1 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/></svg>
+          </span>
+          <span class="pill tbd">미정 · 의결 대기</span>
         </div>
-        <h3 class="chg-title">우리아이자립펀드, 정부가 연 최대 120만 원 적립</h3>
-        <p class="chg-big">연 최대 <span class="hl">120만 원</span> 적립</p>
-        <p class="chg-desc">정부가 아이 몫으로 매년 최대 120만 원을 적립해 줘요. 예산 1,465억 원은 확정됐고, 출시 시기와 조건은 아직 안 정해졌어요.</p>
-      </article>
+        <p class="tile-big">50만 원</p>
+        <p class="tile-core">경기도 산후조리비</p>
 
-      <!-- 13 -->
-      <article class="change">
-        <div class="change-head">
-          <span class="chg-num">13</span>
-          <span class="pill wait">예정</span>
-        </div>
-        <h3 class="chg-title">인구감소지역 공공산후조리원, 운영비 지원</h3>
-        <p class="chg-big">운영비 <span class="hl">일부 지원</span></p>
-        <p class="chg-desc">인구감소지역에 사는 산모가 집 가까이에서 산후조리를 할 수 있도록, 공공산후조리원 운영비 일부를 지방소멸대응기금으로 지원해요. 2027년 1월 시행을 목표로 하고 있어요.</p>
-        <p class="chg-note">인구감소지역에 해당하는 곳만 받아요. 어느 지역에 얼마나 지원할지는 지역별 투자계획에 따라 달라져요.</p>
-      </article>
+        <svg class="diagram" viewBox="0 0 340 58" role="img" aria-label="2027년 1~6월생은 144억 원 편성, 7~12월생은 미정">
+          <text x="1" y="11" font-size="10.5" font-weight="600" fill="#86868B">2027년 출생아</text>
+          <rect x="0" y="18" width="162" height="36" rx="11" fill="#EAF4FF" stroke="#B3D7FF" stroke-width="1"/>
+          <text x="12" y="41" font-size="12" font-weight="600" fill="#0066CC">1~6월생</text>
+          <text x="150" y="41" text-anchor="end" font-size="12" font-weight="700" fill="#0066CC">144억 편성</text>
+          <rect x="178" y="18" width="162" height="36" rx="11" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.2" stroke-dasharray="4 4"/>
+          <text x="190" y="41" font-size="12" font-weight="600" fill="#424245">7~12월생</text>
+          <text x="328" y="41" text-anchor="end" font-size="12" font-weight="700" fill="#6E6E73">미정</text>
+        </svg>
 
-      <!-- 14 -->
-      <article class="change">
-        <div class="change-head">
-          <span class="chg-num">14</span>
-          <span class="pill tbd">미정</span>
-        </div>
-        <h3 class="chg-title">경기도 산후조리비 50만&nbsp;원, 1~6월생까지 예산에</h3>
-        <p class="chg-big">1~6월생 <span class="hl">144억 원</span> 편성</p>
-        <p class="chg-desc">2027년 1~6월에 태어난 아기 몫으로 144억 원이 편성됐어요. 경기도의회 본예산 의결을 기다리고 있고, 7월생부터는 아직 미정이에요.</p>
-        <a class="chg-link" href="https://qscqsc119-arch.github.io/gyeonggi-sanhoojori-2027/" target="_blank" rel="noopener">경기도 산후조리비 자세히 보기 ↗</a>
+        <p class="tile-tag">경기도의회 본예산 의결을 기다리고 있어요. 7월생부터는 아직 미정이에요.</p>
+        <a class="inline-link" href="https://qscqsc119-arch.github.io/gyeonggi-sanhoojori-2027/" target="_blank" rel="noopener">경기도 산후조리비 자세히 보기 ↗</a>
       </article>
 
     </div>
 
     <div class="note">
-      <strong>[예정] 항목은 지금 당장 받는 돈이 아니에요.</strong> 법이 통과되거나 세부 절차가 나와야 확정되니, 소식이 나오면 다시 확인해 보세요.
+      <strong>[예정]은 지금 당장 받는 돈이 아니에요.</strong> 법이 통과되거나 세부 절차가 나와야 확정돼요. [미정]은 도의회 의결 결과에 따라 달라져요.
     </div>
   </section>
 
   <!-- ============ 04 CHECKLIST ============ -->
   <section class="section" id="checklist">
     <p class="sec-label">04 <span>· 결혼·출생일·상황별 체크리스트</span></p>
-    <h2>결혼부터 출생일까지<br>하나씩 체크해 보세요</h2>
-    <p class="prose">해당되는 항목만 왼쪽 동그라미를 눌러 체크해 두세요. 다시 들어와도 체크한 건 그대로 남아 있어요.</p>
+    <h2>내 상황만 체크해 보세요</h2>
+    <p class="lead">해당되는 것만 누르면 돼요. 누른 건 다시 들어와도 그대로 남아 있어요.</p>
 
-    <div class="progress-row">
-      <div class="progress-track" aria-hidden="true"><span class="progress-fill" id="progressFill"></span></div>
-      <p class="progress-text" aria-live="polite"><strong id="progressCount">0</strong> / 9 확인</p>
+    <div class="check-top">
+      <div class="ring-box" aria-hidden="true">
+        <svg viewBox="0 0 80 80">
+          <circle class="ring-bg" cx="40" cy="40" r="33"/>
+          <circle class="ring-fill" id="ringFill" cx="40" cy="40" r="33" transform="rotate(-90 40 40)"/>
+        </svg>
+        <span class="ring-num"><b id="progressCount">0</b><i>/9</i></span>
+      </div>
+      <div class="check-txt">
+        <p class="check-msg" id="progressMsg" aria-live="polite">해당되는 것만 눌러 보세요</p>
+        <p class="check-sub">누르면 자동 저장 · 다시 들어와도 그대로예요</p>
+      </div>
     </div>
 
     <ul class="todo-list">
@@ -858,7 +905,7 @@
         <button type="button" class="todo-check" data-item="check7" aria-label="혼인지원금 신청 일정 체크" aria-pressed="false"><span class="box">✓</span></button>
         <div class="todo-body">
           <p class="todo-title">2027년 1월 1일 이후 혼인신고하면, 혼인지원금 100만 원 챙기기</p>
-          <p class="todo-desc">부부 합산 100만 원(1인당 50만 원)이에요. 2027년 7월부터 신청을 받고, 1~6월에 신고한 부부도 소급해서 받아요.</p>
+          <p class="todo-desc">1인당 50만 × 2 · 7월부터 신청, 1~6월 신고분도 소급</p>
           <div class="todo-tags"><span class="pill wait">예정</span></div>
         </div>
       </li>
@@ -866,8 +913,8 @@
       <li class="todo" id="check8">
         <button type="button" class="todo-check" data-item="check8" aria-label="혼인세액공제와 혼인지원금 비교 체크" aria-pressed="false"><span class="box">✓</span></button>
         <div class="todo-body">
-          <p class="todo-title">2026년 12월 31일까지 신고할지, 연말정산 세액공제와 비교하기</p>
-          <p class="todo-desc">올해 안에 혼인신고하면 2026년 귀속 연말정산에서 1인당 최대 50만 원 세액공제를 받아요. 내년에 신고하면 현금 100만 원이에요.</p>
+          <p class="todo-title">2026년 12월 31일까지 신고할지, 세액공제와 비교하기</p>
+          <p class="todo-desc">올해 신고 = 세액공제 1인당 최대 50만 · 내년 신고 = 현금 100만</p>
           <div class="todo-tags"><span class="pill ok">확정</span></div>
         </div>
       </li>
@@ -876,7 +923,7 @@
         <button type="button" class="todo-check" data-item="check1" aria-label="1월 1~20일생 아동수당 직접 신청 체크" aria-pressed="false"><span class="box">✓</span></button>
         <div class="todo-body">
           <p class="todo-title">1월 1~20일생이면, 60일 안에 아동수당 직접 신청</p>
-          <p class="todo-desc">출생일을 포함해 60일 안에 복지로나 주민센터에서 신청해요.</p>
+          <p class="todo-desc">출생일 포함 60일 안 · 복지로나 주민센터에서</p>
           <div class="todo-tags"><span class="pill ok">확정</span></div>
         </div>
       </li>
@@ -885,7 +932,7 @@
         <button type="button" class="todo-check" data-item="check2" aria-label="1월 21일생 이후 자동 지급 확인 체크" aria-pressed="false"><span class="box">✓</span></button>
         <div class="todo-body">
           <p class="todo-title">1월 21일생 이후면, 아동수당·첫만남이용권 자동 지급 확인</p>
-          <p class="todo-desc">따로 신청하지 않아도 자동으로 들어와요.</p>
+          <p class="todo-desc">따로 신청 안 해도 자동으로 들어와요</p>
           <div class="todo-tags"><span class="pill ok">확정</span></div>
         </div>
       </li>
@@ -894,7 +941,7 @@
         <button type="button" class="todo-check" data-item="check3" aria-label="1~6월생 차액 정산 대기 체크" aria-pressed="false"><span class="box">✓</span></button>
         <div class="todo-body">
           <p class="todo-title">1~6월생이면, 기존 수당 먼저 받고 7월 이후 차액 정산 대기</p>
-          <p class="todo-desc">첫만남이용권·부모급여를 먼저 받고, 아이맞이지원금 차액은 7월 이후에 정산받아요.</p>
+          <p class="todo-desc">첫만남이용권·부모급여 먼저 → 아이맞이지원금 차액은 7월 이후</p>
           <div class="todo-tags"><span class="pill wait">예정</span></div>
         </div>
       </li>
@@ -902,8 +949,8 @@
       <li class="todo" id="check4">
         <button type="button" class="todo-check" data-item="check4" aria-label="0~1세 가정보육 계획 점검 체크" aria-pressed="false"><span class="box">✓</span></button>
         <div class="todo-body">
-          <p class="todo-title">0~1세 가정보육 vs 어린이집 등원 계획 점검</p>
-          <p class="todo-desc">집에서 키우면 월 30만 원 가산금이 붙어요.</p>
+          <p class="todo-title">0~1세, 집에서 키울지 어린이집 보낼지 정하기</p>
+          <p class="todo-desc">집에서 키우면 가산금 월 30만</p>
           <div class="todo-tags"><span class="pill wait">예정</span></div>
         </div>
       </li>
@@ -911,8 +958,8 @@
       <li class="todo" id="check9">
         <button type="button" class="todo-check" data-item="check9" aria-label="방과후 프로그램 이용권 확인 체크" aria-pressed="false"><span class="box">✓</span></button>
         <div class="todo-body">
-          <p class="todo-title">2027학년도 초 3·4학년이면, 방과후 프로그램 이용권 확인</p>
-          <p class="todo-desc">지금 초 2·3학년이 2027년 3월에 초 3·4학년이 돼요. 연 50만 원 상당 수강료를 지원받아요.</p>
+          <p class="todo-title">2027학년도 초 3·4학년이면, 방과후 이용권 확인</p>
+          <p class="todo-desc">지금 초 2·3학년 · 연 50만 원 상당 수강료</p>
           <div class="todo-tags"><span class="pill ok">확정</span></div>
         </div>
       </li>
@@ -920,8 +967,8 @@
       <li class="todo" id="check5">
         <button type="button" class="todo-check" data-item="check5" aria-label="회사 출산지원금·프리랜서 육아수당 확인 체크" aria-pressed="false"><span class="box">✓</span></button>
         <div class="todo-body">
-          <p class="todo-title">회사 출산지원금·프리랜서 육아수당 해당 여부 확인</p>
-          <p class="todo-desc">임신 중 받은 회사 출산지원금도 2027년 1월 1일 지급분부터 비과세예요. 프리랜서·1인 자영업자 육아수당은 6월 공고를 확인하세요.</p>
+          <p class="todo-title">회사 출산지원금·프리랜서 육아수당 해당되는지 확인</p>
+          <p class="todo-desc">출산지원금 비과세는 2027.1.1 지급분부터 · 프리랜서 육아수당은 6월 공고 확인</p>
           <div class="todo-tags"><span class="pill ok">확정</span></div>
         </div>
       </li>
@@ -929,8 +976,8 @@
       <li class="todo" id="check6">
         <button type="button" class="todo-check" data-item="check6" aria-label="경기도 산후조리비 신청 확인 체크" aria-pressed="false"><span class="box">✓</span></button>
         <div class="todo-body">
-          <p class="todo-title">경기도 거주 시, 출생 12개월 안에 경기민원24 신청 확인</p>
-          <p class="todo-desc">산후조리비는 출생 12개월 안에 신청해요. 2027년 1~6월생 예산은 도의회 의결을 기다리고 있어요.</p>
+          <p class="todo-title">경기도 살면, 출생 12개월 안에 경기민원24로 산후조리비 신청</p>
+          <p class="todo-desc">1~6월생 예산은 도의회 의결을 기다리고 있어요</p>
           <div class="todo-tags"><span class="pill tbd">미정</span></div>
         </div>
       </li>
@@ -941,11 +988,12 @@
   <!-- ============ 05 LINKS ============ -->
   <section class="section" id="links">
     <p class="sec-label">05 <span>· 공식 신청·확인 링크</span></p>
-    <h2>신청과 확인은<br>공식 사이트에서</h2>
-    <p class="prose">신청 기간과 조건이 궁금하면 여기서 바로 확인하세요.</p>
+    <h2>신청·확인은 여기서</h2>
+    <p class="lead">신청 기간이나 조건이 헷갈리면 공식 사이트에서 확인해요.</p>
 
     <div class="links">
       <a class="link-card" href="https://www.bokjiro.go.kr" target="_blank" rel="noopener">
+        <span class="lchip" aria-hidden="true">복</span>
         <span class="link-main">
           <b>복지로</b>
           <small>아동수당 · 첫만남이용권 · 부모급여 신청</small>
@@ -953,6 +1001,7 @@
         <span class="link-go" aria-hidden="true">↗</span>
       </a>
       <a class="link-card" href="https://www.gov.kr" target="_blank" rel="noopener">
+        <span class="lchip" aria-hidden="true">정</span>
         <span class="link-main">
           <b>정부24</b>
           <small>행복출산 원스톱 등 정부 서비스 확인</small>
@@ -960,6 +1009,7 @@
         <span class="link-go" aria-hidden="true">↗</span>
       </a>
       <a class="link-card" href="https://www.work24.go.kr" target="_blank" rel="noopener">
+        <span class="lchip" aria-hidden="true">고</span>
         <span class="link-main">
           <b>고용24</b>
           <small>출산전후휴가 급여 · 육아수당 확인</small>
@@ -967,6 +1017,7 @@
         <span class="link-go" aria-hidden="true">↗</span>
       </a>
       <a class="link-card" href="https://gg24.gg.go.kr" target="_blank" rel="noopener">
+        <span class="lchip" aria-hidden="true">경</span>
         <span class="link-main">
           <b>경기민원24</b>
           <small>경기도 산후조리비 신청</small>
@@ -975,9 +1026,10 @@
       </a>
     </div>
 
-    <p class="links-cap">이번 업데이트에 참고한 발표 자료</p>
+    <p class="links-cap">참고한 발표 자료</p>
     <div class="links">
       <a class="link-card" href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794927" target="_blank" rel="noopener">
+        <span class="lchip ref" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span>
         <span class="link-main">
           <b>「2027년 꼭 챙겨야 할 인구정책 22선」</b>
           <small>인구전략위원회 · 2026.12.22</small>
@@ -985,6 +1037,7 @@
         <span class="link-go" aria-hidden="true">↗</span>
       </a>
       <a class="link-card" href="https://www.yna.co.kr/view/AKR20261222104900530" target="_blank" rel="noopener">
+        <span class="lchip ref" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span>
         <span class="link-main">
           <b>연합뉴스 2026.12.22 보도</b>
           <small>내년 결혼하는 부부에 혼인지원금 100만원…하반기부터 지급</small>
@@ -992,6 +1045,7 @@
         <span class="link-go" aria-hidden="true">↗</span>
       </a>
       <a class="link-card" href="https://www.mogef.go.kr/nw/rpd/nw_rpd_s001d.do?bbtSn=711521&amp;mid=news406" target="_blank" rel="noopener">
+        <span class="lchip ref" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span>
         <span class="link-main">
           <b>성평등가족부 보도설명자료</b>
           <small>2026.11.11 · 혼인지원금은 혼인세액공제의 한계를 보완하는 보편적 지원입니다</small>
@@ -1003,8 +1057,8 @@
 
   <!-- ============ FOOTER ============ -->
   <footer class="footer">
-    <p>이 페이지는 2026년 12월 22일 기준으로 정리했어요. [예정] 항목은 법 통과나 세부 절차에 따라, [미정] 항목은 의결 결과에 따라 달라질 수 있어요.</p>
-    <p class="src">출처: 기획예산처 2027년 예산안, 인구전략위원회 「2027년 꼭 챙겨야 할 인구정책 22선」(2026.12.22), 성평등가족부 보도설명자료(2026.11.11), 보건복지부·고용노동부 발표, 국회·경기도·경기도의회 보도자료</p>
+    <p>2026년 12월 22일 기준으로 정리했어요. [예정]은 법 통과·세부 절차에 따라, [미정]은 의결 결과에 따라 달라질 수 있어요.</p>
+    <p class="src-line">출처: 기획예산처 2027년 예산안 · 인구전략위원회 「2027년 꼭 챙겨야 할 인구정책 22선」(2026.12.22) · 성평등가족부 보도설명자료(2026.11.11) · 보건복지부·고용노동부 발표 · 국회·경기도·경기도의회 보도자료</p>
     <p class="footer-id">진우야놀자 @j.woo.0416</p>
   </footer>
 
@@ -1013,16 +1067,28 @@
 <script>
   (function () {
     var todoChecks = document.querySelectorAll('.todo-check');
+    var ringFill = document.getElementById('ringFill');
+    var ringLen = 2 * Math.PI * 33;
+    if (ringFill) {
+      ringFill.style.strokeDasharray = ringLen.toFixed(2);
+      ringFill.style.strokeDashoffset = ringLen.toFixed(2);
+    }
 
     function updateProgress() {
       var done = 0;
       for (var k = 0; k < todoChecks.length; k++) {
         if (todoChecks[k].getAttribute('aria-pressed') === 'true') done++;
       }
-      var fill = document.getElementById('progressFill');
+      var total = todoChecks.length || 1;
+      if (ringFill) ringFill.style.strokeDashoffset = (ringLen * (1 - done / total)).toFixed(2);
       var count = document.getElementById('progressCount');
-      if (fill) fill.style.width = Math.round(done / todoChecks.length * 100) + '%';
       if (count) count.textContent = done;
+      var msg = document.getElementById('progressMsg');
+      if (msg) {
+        if (done === 0) msg.textContent = '해당되는 것만 눌러 보세요';
+        else if (done === total) msg.textContent = total + '개 다 확인했어요';
+        else msg.textContent = total + '개 중 ' + done + '개 확인했어요';
+      }
     }
 
     for (var t = 0; t < todoChecks.length; t++) {
