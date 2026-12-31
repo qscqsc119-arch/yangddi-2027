@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>2027 육아정책 5가지 한눈에 보기</title>
+  <meta name="description" content="2027년부터 바뀌는 육아정책 5가지를 도식과 인포그래픽으로 쉽고 한눈에 정리한 안내 페이지" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    @font-face {
+      font-family: 'Freesentation';
+      src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2404@1.0/Freesentation-6SemiBold.woff2') format('woff2');
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Freesentation';
+      src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2404@1.0/Freesentation-7Bold.woff2') format('woff2');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Freesentation';
+      src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2404@1.0/Freesentation-8ExtraBold.woff2') format('woff2');
+      font-weight: 800;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --bg: #F5F6F8;
+      --card: #FFFFFF;
+      --ink: #191F28;
+      --ink-2: #4E5968;
+      --ink-3: #8B95A1;
+      --line: #E5E8EB;
+      --blue: #2563EB;
+      --blue-soft: #EFF6FF;
+      --green: #0F9D6B;
+      --green-soft: #ECFDF5;
+      --amber: #D97706;
+      --amber-soft: #FFFBEB;
+      --red: #E11D48;
+      --red-soft: #FFF1F2;
+      --indigo: #4F46E5;
+      --indigo-soft: #EEF2FF;
+      --radius: 22px;
+      --font-display: 'Freesentation', 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 20px 16px calc(48px + env(safe-area-inset-bottom));
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--card);
+      border-radius: 26px;
+      padding: 24px 20px 20px;
+      border: 1px solid var(--line);
+      margin-bottom: 14px;
+    }
+    .hero-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: 27px;
+      font-weight: 800;
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+      margin: 0 0 8px;
+      color: var(--ink);
+    }
+    .hero-sub {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink-2);
+      font-weight: 500;
+    }
+    .hero-img {
+      width: 82px;
+      height: 82px;
+      border-radius: 20px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: #FDFBF7;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-top: 18px;
+    }
+    .kpi {
+      background: #F8F9FB;
+      border-radius: 16px;
+      padding: 12px 13px;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.12s ease, background 0.12s ease;
+      display: block;
+    }
+    .kpi:active { transform: scale(0.98); background: #EFF2F6; }
+    .kpi-label {
+      font-size: 12px;
+      color: var(--ink-2);
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+    .kpi-val {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .kpi-val.blue { color: var(--blue); }
+    .kpi-val.indigo { color: var(--indigo); }
+    .kpi-val.green { color: var(--green); }
+    .kpi-val.amber { color: var(--amber); }
+
+    /* Jump Pills */
+    .pills {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 2px 0 12px;
+      scrollbar-width: none;
+    }
+    .pills::-webkit-scrollbar { display: none; }
+    .pill {
+      flex-shrink: 0;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 13px;
+      font-family: var(--font-display);
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink-2);
+      text-decoration: none;
+      min-height: 36px;
+      display: inline-flex;
+      align-items: center;
+    }
+    .pill:active { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+    /* Policy Card */
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      padding: 20px 18px;
+      margin-bottom: 14px;
+      scroll-margin-top: 12px;
+    }
+    .card-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      margin-bottom: 16px;
+    }
+    .num {
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 800;
+      color: #fff;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .num.c1 { background: var(--blue); }
+    .num.c2 { background: var(--indigo); }
+    .num.c3 { background: var(--green); }
+    .num.c4 { background: var(--amber); }
+    .num.c5 { background: #191F28; }
+    .card-title {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.28;
+      margin: 0;
+      color: var(--ink);
+    }
+    .card-one {
+      margin: 3px 0 0;
+      font-size: 13.5px;
+      color: var(--ink-2);
+      font-weight: 500;
+    }
+
+    /* Visual Diagram Containers */
+    .diagram {
+      background: #F8F9FB;
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+    .diag-label {
+      font-family: var(--font-display);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-2);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* 01 Timeline Split */
+    .split-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .box {
+      border-radius: 14px;
+      padding: 12px;
+      text-align: center;
+    }
+    .box.warn { background: var(--red-soft); border: 1.5px solid #FECDD3; }
+    .box.ok { background: var(--blue-soft); border: 1.5px solid #BFDBFE; }
+    .box-date {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+    .box.warn .box-date { color: var(--red); }
+    .box.ok .box-date { color: var(--blue); }
+    .box-big {
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+    .box-desc {
+      font-size: 12px;
+      color: var(--ink-2);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+
+    .chip-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .chip-group {
+      background: #fff;
+      border-radius: 12px;
+      padding: 10px;
+      border: 1px solid var(--line);
+    }
+    .chip-head {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+    .chip-head.blue { color: var(--blue); }
+    .chip-head.gray { color: var(--ink-2); }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+    .chip {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 3px 7px;
+      border-radius: 7px;
+      background: var(--blue-soft);
+      color: var(--blue);
+    }
+    .chip.gray {
+      background: #F2F4F6;
+      color: var(--ink-2);
+    }
+
+    /* 02 Stacked Bar + Quarter Flow */
+    .stack-bar {
+      display: flex;
+      height: 44px;
+      border-radius: 12px;
+      overflow: hidden;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 13.5px;
+    }
+    .stack-seg {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+      padding: 0 6px;
+    }
+    .stack-seg.s1 { background: var(--indigo); flex: 1; }
+    .stack-seg.s2 { background: #818CF8; flex: 1; }
+    .stack-seg.g1 { background: var(--amber); flex: 68.5; }
+    .stack-seg.g2 { background: #CBD5E1; color: var(--ink); flex: 31.5; }
+
+    .quarters {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .q-box {
+      background: #fff;
+      border: 1.5px solid #C7D2FE;
+      border-radius: 12px;
+      padding: 10px 4px;
+      text-align: center;
+    }
+    .q-tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--indigo);
+    }
+    .q-amt {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-top: 2px;
+    }
+    .mini-stats {
+      display: flex;
+      justify-content: space-between;
+      gap: 6px;
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--ink-2);
+      font-weight: 600;
+      background: #fff;
+      border-radius: 10px;
+      padding: 8px 10px;
+      border: 1px solid var(--line);
+    }
+    .mini-stats b { color: var(--ink); font-family: var(--font-display); }
+
+    /* 03 Age Step Chart */
+    .steps-chart {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      align-items: end;
+    }
+    .bar-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .bar-pill {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    .bar-pill.green { background: var(--green-soft); color: var(--green); }
+    .bar-pill.new { background: var(--green); color: #fff; }
+    .bar-pill.gray { background: #E5E8EB; color: var(--ink-2); }
+    .bar-shape {
+      width: 100%;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 14px;
+      padding: 8px 4px;
+    }
+    .bar-shape.b1 { height: 54px; background: #D1FAE5; color: #065F46; }
+    .bar-shape.b2 { height: 74px; background: var(--green); color: #fff; }
+    .bar-shape.b3 { height: 90px; background: #E2E8F0; color: #334155; }
+    .bar-cap {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-top: 6px;
+    }
+    .bar-sub {
+      font-size: 11px;
+      color: var(--ink-3);
+      font-weight: 500;
+    }
+
+    /* 04 Flow Arrows */
+    .flow {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto 1fr;
+      gap: 4px;
+      align-items: center;
+      margin-top: 10px;
+    }
+    .flow-node {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 9px 6px;
+      text-align: center;
+    }
+    .flow-node.hi {
+      border-color: #FCD34D;
+      background: var(--amber-soft);
+    }
+    .flow-t {
+      font-family: var(--font-display);
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .flow-s {
+      font-size: 11px;
+      color: var(--ink-2);
+      margin-top: 2px;
+    }
+    .flow-arrow {
+      font-family: var(--font-display);
+      font-weight: 800;
+      color: var(--ink-3);
+      font-size: 14px;
+    }
+
+    /* 05 3-month Bars */
+    .months {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1.15fr;
+      gap: 6px;
+      align-items: stretch;
+    }
+    .m-box {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 4px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .m-box.total {
+      background: #191F28;
+      border-color: #191F28;
+      color: #fff;
+    }
+    .m-label { font-size: 11px; font-weight: 600; color: var(--ink-3); }
+    .m-box.total .m-label { color: #CBD5E1; }
+    .m-val {
+      font-family: var(--font-display);
+      font-size: 15.5px;
+      font-weight: 800;
+      margin-top: 2px;
+    }
+
+    /* Note Line */
+    .note {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      background: #FFF8EB;
+      color: #92400E;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.42;
+    }
+    .note-dot {
+      font-family: var(--font-display);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Check Row */
+    .chk-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+      padding: 11px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: #fff;
+      cursor: pointer;
+      user-select: none;
+      min-height: 44px;
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+    .chk-row.done {
+      background: var(--green-soft);
+      border-color: #A7F3D0;
+    }
+    .chk-box {
+      width: 22px;
+      height: 22px;
+      border-radius: 7px;
+      border: 2px solid #CBD5E1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+      color: #fff;
+      flex-shrink: 0;
+      background: #fff;
+    }
+    .chk-row.done .chk-box {
+      background: var(--green);
+      border-color: var(--green);
+    }
+    .chk-text {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .chk-row.done .chk-text {
+      color: #065F46;
+      text-decoration: line-through;
+    }
+
+    /* Links Grid */
+    .links-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+    .links-title {
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 800;
+      margin: 0 0 12px;
+    }
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    .link-btn {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 12px 13px;
+      background: #F8F9FB;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      text-decoration: none;
+      color: var(--ink);
+      min-height: 54px;
+      transition: transform 0.1s ease, background 0.1s ease;
+    }
+    .link-btn:active { transform: scale(0.98); background: #EFF2F6; }
+    .link-name {
+      font-family: var(--font-display);
+      font-size: 14.5px;
+      font-weight: 800;
+    }
+    .link-sub {
+      font-size: 11.5px;
+      color: var(--ink-2);
+      margin-top: 2px;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--ink-3);
+      line-height: 1.5;
+      padding: 6px 8px 0;
+    }
+
+    @media (min-width: 640px) {
+      .hero { padding: 28px 26px 24px; }
+      .hero-title { font-size: 32px; }
+      .hero-grid { grid-template-columns: repeat(4, 1fr); }
+      .card { padding: 24px 24px; }
+      .card-title { font-size: 22px; }
+      .links-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="hero-top">
+        <div>
+          <h1 class="hero-title">2027 육아정책 5개<br />한눈에 정리</h1>
+          <p class="hero-sub">영상에 못 담은 조건과 날짜를<br />그림으로 딱 필요한 만큼만 모았어요.</p>
+        </div>
+        <img class="hero-img" src="hero-sheep.png" alt="2027 아기 양 일러스트" />
+      </div>
+      <div class="hero-grid">
+        <a class="kpi" href="#p1">
+          <div class="kpi-label">1. 자동지급</div>
+          <div class="kpi-val blue">1월 21일~</div>
+        </a>
+        <a class="kpi" href="#p2">
+          <div class="kpi-label">2. 아이맞이</div>
+          <div class="kpi-val indigo">1,000만원</div>
+        </a>
+        <a class="kpi" href="#p4">
+          <div class="kpi-label">4. 산후도우미</div>
+          <div class="kpi-val amber">103.5만원</div>
+        </a>
+        <a class="kpi" href="#p5">
+          <div class="kpi-label">5. 프리랜서</div>
+          <div class="kpi-val">150만원</div>
+        </a>
+      </div>
+    </section>
+
+    <nav class="pills" aria-label="항목 바로가기">
+      <a class="pill" href="#p1">1. 자동지급</a>
+      <a class="pill" href="#p2">2. 수당·지원금</a>
+      <a class="pill" href="#p3">3. 무상보육</a>
+      <a class="pill" href="#p4">4. 산후도우미</a>
+      <a class="pill" href="#p5">5. 프리랜서</a>
+      <a class="pill" href="#links">신청 사이트</a>
+    </nav>
+
+    <!-- 01 -->
+    <section class="card" id="p1">
+      <div class="card-head">
+        <div class="num c1">1</div>
+        <div>
+          <h2 class="card-title">1월 21일부터 출산지원금 일부 자동지급</h2>
+          <p class="card-one">출생일 기준으로 신청 방법이 달라져요.</p>
+        </div>
+      </div>
+
+      <div class="diagram">
+        <div class="diag-label"><span>출생일 기준 분기</span><span>핵심: 2027.01.21</span></div>
+        <div class="split-2">
+          <div class="box warn">
+            <div class="box-date">~ 2027.1.20 출생</div>
+            <div class="box-big">직접 신청</div>
+            <div class="box-desc">60일 넘기면 소급 불가<br />신청한 달부터만 지급</div>
+          </div>
+          <div class="box ok">
+            <div class="box-date">2027.1.21 ~ 출생</div>
+            <div class="box-big">자동 지급</div>
+            <div class="box-desc">출생신고만 하면<br />3종은 따로 신청 X</div>
+          </div>
+        </div>
+
+        <div class="chip-row">
+          <div class="chip-group">
+            <div class="chip-head blue">자동 지급 3종</div>
+            <div class="chips">
+              <span class="chip">아동수당</span>
+              <span class="chip">부모급여</span>
+              <span class="chip">첫만남이용권</span>
+            </div>
+          </div>
+          <div class="chip-group">
+            <div class="chip-head gray">따로 신청</div>
+            <div class="chips">
+              <span class="chip gray">산후도우미</span>
+              <span class="chip gray">지자체 지원금</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="note"><span class="note-dot">!</span><span>전부 자동은 아니에요. 산후도우미·지자체 출산축하금은 1월 21일 이후 출생아도 직접 신청해야 해요.</span></div>
+      <div class="chk-row" data-key="chk_01" role="checkbox" aria-checked="false" tabindex="0">
+        <div class="chk-box"></div>
+        <div class="chk-text">우리 아기 출생일 기준 신청 여부 확인 완료</div>
+      </div>
+    </section>
+
+    <!-- 02 -->
+    <section class="card" id="p2">
+      <div class="card-head">
+        <div class="num c2">2</div>
+        <div>
+          <h2 class="card-title">아동기본수당 월 20만원 · 아이맞이지원금 1,000만원</h2>
+          <p class="card-one">2027년 7월 시행 예정 · 2027년생 소급 적용</p>
+        </div>
+      </div>
+
+      <div class="diagram">
+        <div class="diag-label"><span>아동기본수당 월 20만원 구성</span><span>13세 미만</span></div>
+        <div class="stack-bar" role="img" aria-label="현금 10만원과 지역사랑상품권 10만원 반반 구성">
+          <div class="stack-seg s1">현금 10만</div>
+          <div class="stack-seg s2">지역상품권 10만</div>
+        </div>
+      </div>
+
+      <div class="diagram">
+        <div class="diag-label"><span>아이맞이지원금 1,000만원 지급</span><span>첫째 · 4회 분할</span></div>
+        <div class="quarters">
+          <div class="q-box"><div class="q-tag">1분기</div><div class="q-amt">250만</div></div>
+          <div class="q-box"><div class="q-tag">2분기</div><div class="q-amt">250만</div></div>
+          <div class="q-box"><div class="q-tag">3분기</div><div class="q-amt">250만</div></div>
+          <div class="q-box"><div class="q-tag">4분기</div><div class="q-amt">250만</div></div>
+        </div>
+        <div class="mini-stats">
+          <span>둘째 <b>1,200만</b></span>
+          <span>셋째+ <b>1,500만</b></span>
+          <span>우대지역 <b>+500만</b></span>
+        </div>
+      </div>
+
+      <div class="note"><span class="note-dot">!</span><span>기존 수당과 통합 개편되는 구조예요. 2027년 1~6월 출생아는 7월 시행 뒤 차액을 정산해 받아요.</span></div>
+      <div class="chk-row" data-key="chk_02" role="checkbox" aria-checked="false" tabindex="0">
+        <div class="chk-box"></div>
+        <div class="chk-text">2027년 7월 시행 공고 때 차액 정산 확인</div>
+      </div>
+    </section>
+
+    <!-- 03 -->
+    <section class="card" id="p3">
+      <div class="card-head">
+        <div class="num c3">3</div>
+        <div>
+          <h2 class="card-title">무상교육·보육 확대, 보육료 단가 6% 인상</h2>
+          <p class="card-one">연령별로 지원 방식이 한눈에 달라져요.</p>
+        </div>
+      </div>
+
+      <div class="diagram">
+        <div class="diag-label"><span>어린이집 · 유치원 연령별 변화</span><span>2027년 확정</span></div>
+        <div class="steps-chart">
+          <div class="bar-col">
+            <div class="bar-pill green">+6%</div>
+            <div class="bar-shape b1">단가 인상</div>
+            <div class="bar-cap">0 ~ 2세</div>
+            <div class="bar-sub">바우처 단가</div>
+          </div>
+          <div class="bar-col">
+            <div class="bar-pill new">신규 확대</div>
+            <div class="bar-shape b2">무상</div>
+            <div class="bar-cap">만 3세반</div>
+            <div class="bar-sub">2027년 추가</div>
+          </div>
+          <div class="bar-col">
+            <div class="bar-pill gray">유지</div>
+            <div class="bar-shape b3">무상</div>
+            <div class="bar-cap">만 4 ~ 5세</div>
+            <div class="bar-sub">기존 적용</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="note"><span class="note-dot">!</span><span>보육료 6% 인상은 부모 통장으로 현금이 들어오는 게 아니라, 기관 지원 바우처 단가가 오르는 거예요.</span></div>
+      <div class="chk-row" data-key="chk_03" role="checkbox" aria-checked="false" tabindex="0">
+        <div class="chk-box"></div>
+        <div class="chk-text">우리 아이 연령대(0~2세 / 3세반) 적용 확인</div>
+      </div>
+    </section>
+
+    <!-- 04 -->
+    <section class="card" id="p4">
+      <div class="card-head">
+        <div class="num c4">4</div>
+        <div>
+          <h2 class="card-title">산후도우미 정부지원 최대 1,035,000원</h2>
+          <p class="card-one">단태아 첫째 · 표준 10일 · 중위소득 150% 이하 기준</p>
+        </div>
+      </div>
+
+      <div class="diagram">
+        <div class="diag-label"><span>총 이용요금 151만 2천원 중 비중</span><span>정부 68.5%</span></div>
+        <div class="stack-bar" role="img" aria-label="정부지원금 103만 5천원과 본인부담금 47만 7천원">
+          <div class="stack-seg g1">지원 103.5만</div>
+          <div class="stack-seg g2">본인 47.7만</div>
+        </div>
+
+        <div class="flow">
+          <div class="flow-node">
+            <div class="flow-t">예정일 40일 전</div>
+            <div class="flow-s">신청 시작</div>
+          </div>
+          <div class="flow-arrow">›</div>
+          <div class="flow-node hi">
+            <div class="flow-t">출산 후 60일</div>
+            <div class="flow-s">신청 마감</div>
+          </div>
+          <div class="flow-arrow">›</div>
+          <div class="flow-node">
+            <div class="flow-t">출산 후 90일</div>
+            <div class="flow-s">사용 기한</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="note"><span class="note-dot">!</span><span>미리 도우미를 쓰고 나중에 청구(소급)할 수 없어요. 꼭 신청하고 승인된 뒤에 시작하세요.</span></div>
+      <div class="chk-row" data-key="chk_04" role="checkbox" aria-checked="false" tabindex="0">
+        <div class="chk-box"></div>
+        <div class="chk-text">복지로 / 보건소 신청 기한(출산 후 60일) 메모</div>
+      </div>
+    </section>
+
+    <!-- 05 -->
+    <section class="card" id="p5">
+      <div class="card-head">
+        <div class="num c5">5</div>
+        <div>
+          <h2 class="card-title">고용보험 없는 프리랜서 부모도 육아수당 150만원</h2>
+          <p class="card-one">2027년 6월 시행 예정 · 3개월 분할 지급</p>
+        </div>
+      </div>
+
+      <div class="diagram">
+        <div class="diag-label"><span>지급 구조</span><span>월 50만 × 3개월</span></div>
+        <div class="months">
+          <div class="m-box"><div class="m-label">1개월차</div><div class="m-val">50만</div></div>
+          <div class="m-box"><div class="m-label">2개월차</div><div class="m-val">50만</div></div>
+          <div class="m-box"><div class="m-label">3개월차</div><div class="m-val">50만</div></div>
+          <div class="m-box total"><div class="m-label">합계</div><div class="m-val">150만원</div></div>
+        </div>
+
+        <div class="split-2" style="margin-top:10px;">
+          <div class="chip-group">
+            <div class="chip-head gray">고용보험 없음</div>
+            <div class="box-desc" style="text-align:left; font-size:12.5px; color:var(--ink);">프리랜서 · 1인 자영업자<br /><b>출산 여성</b> (전년 소득 240만↑)</div>
+          </div>
+          <div class="chip-group">
+            <div class="chip-head blue">고용보험 가입</div>
+            <div class="box-desc" style="text-align:left; font-size:12.5px; color:var(--ink);">노무제공자 · 예술인<br /><b>엄마 · 아빠 모두</b> 해당</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="note"><span class="note-dot">!</span><span>‘부모 모두’는 고용보험 가입 노무·예술인 기준이에요. 최종 신청 창구와 서류는 2027년 공고를 확인해 주세요.</span></div>
+      <div class="chk-row" data-key="chk_05" role="checkbox" aria-checked="false" tabindex="0">
+        <div class="chk-box"></div>
+        <div class="chk-text">우리 집 해당 유형(출산 여성 / 노무·예술인) 체크</div>
+      </div>
+    </section>
+
+    <section class="links-card" id="links">
+      <h2 class="links-title">공식 신청 · 조회 사이트</h2>
+      <div class="links-grid">
+        <a class="link-btn" href="https://www.bokjiro.go.kr" target="_blank" rel="noopener noreferrer">
+          <span class="link-name">복지로</span>
+          <span class="link-sub">아동수당 · 산후도우미</span>
+        </a>
+        <a class="link-btn" href="https://www.gov.kr" target="_blank" rel="noopener noreferrer">
+          <span class="link-name">정부24</span>
+          <span class="link-sub">행복출산 원스톱</span>
+        </a>
+        <a class="link-btn" href="https://www.socialservice.or.kr" target="_blank" rel="noopener noreferrer">
+          <span class="link-name">사회서비스</span>
+          <span class="link-sub">산후도우미 업체 찾기</span>
+        </a>
+        <a class="link-btn" href="https://www.work24.go.kr" target="_blank" rel="noopener noreferrer">
+          <span class="link-name">고용24</span>
+          <span class="link-sub">육아휴직 · 육아수당</span>
+        </a>
+      </div>
+    </section>
+
+    <p class="footer">
+      2026년 12월 기준 공개 확정·발표 자료로 정리했어요.<br />
+      시행 전인 제도는 2027년 공식 공고에서 세부 기준을 꼭 다시 확인해 주세요.
+    </p>
+  </div>
+
+  <script>
+    (function () {
+      var rows = document.querySelectorAll('.chk-row');
+      function render(el, on) {
+        el.classList.toggle('done', on);
+        el.setAttribute('aria-checked', on ? 'true' : 'false');
+        var box = el.querySelector('.chk-box');
+        if (box) box.textContent = on ? '✓' : '';
+      }
+      rows.forEach(function (el) {
+        var key = el.getAttribute('data-key');
+        var saved = false;
+        try { saved = localStorage.getItem(key) === '1'; } catch (e) {}
+        render(el, saved);
+        function toggle() {
+          var next = !el.classList.contains('done');
+          render(el, next);
+          try { localStorage.setItem(key, next ? '1' : '0'); } catch (e) {}
+        }
+        el.addEventListener('click', toggle);
+        el.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
