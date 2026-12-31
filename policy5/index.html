@@ -58,8 +58,14 @@
       background: var(--bg);
       color: var(--ink);
       font-family: var(--font-body);
-      line-height: 1.5;
+      line-height: 1.55;
+      letter-spacing: -0.015em;
+      word-break: keep-all;
+      overflow-wrap: break-word;
       -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, .card-title, .card-one, .hero-sub {
+      text-wrap: balance;
     }
 
     .wrap {
@@ -496,22 +502,27 @@
 
     /* Plain Explain Note */
     .explain {
-      background: #FFF8EB;
+      background: #FFF9ED;
+      border: 1px solid #FDE68A;
       color: #78350F;
-      border-radius: 12px;
-      padding: 11px 13px;
+      border-radius: 14px;
+      padding: 13px 15px;
       font-size: 13.5px;
       font-weight: 500;
-      line-height: 1.48;
+      line-height: 1.56;
+      letter-spacing: -0.01em;
+      word-break: keep-all;
       display: flex;
+      flex-direction: column;
       align-items: flex-start;
-      gap: 8px;
+      gap: 4px;
     }
     .explain-b {
       font-family: var(--font-display);
+      font-size: 12px;
       font-weight: 800;
-      color: var(--amber);
-      flex-shrink: 0;
+      color: #B45309;
+      letter-spacing: -0.01em;
     }
     .explain strong {
       font-weight: 700;
@@ -710,7 +721,7 @@
         </div>
       </div>
 
-      <div class="explain"><span class="explain-b">쉽게 말하면</span><span><strong>전부 자동은 아니에요.</strong> 산후도우미나 시·구에서 주는 출산축하금은 1월 21일 이후에 낳아도 꼭 직접 신청해야 해요.</span></div>
+      <div class="explain"><span class="explain-b">쉽게 말하면</span><span><strong>전부 자동은 아니에요.</strong><br />산후도우미나 시·구 출산축하금은 1월 21일 이후에 낳아도 직접 신청해야 해요.</span></div>
       <div class="chk-row" data-key="chk_01" role="checkbox" aria-checked="false" tabindex="0">
         <div class="chk-box"></div>
         <div class="chk-text">우리 아기 출생일 기준으로 신청 방법 확인했어요</div>
@@ -750,7 +761,7 @@
         </div>
       </div>
 
-      <div class="explain"><span class="explain-b">쉽게 말하면</span><span>예전 수당 위에 더 얹어주는 게 아니라 <strong>하나로 합쳐서 새로 주는 돈</strong>이에요. 1~6월에 태어난 아기는 7월 이후에 <strong>먼저 받은 돈 뺀 나머지</strong>를 챙겨 줘요.</span></div>
+      <div class="explain"><span class="explain-b">쉽게 말하면</span><span>예전 수당 위에 더 얹는 게 아니라 <strong>하나로 합쳐 새로 주는 돈</strong>이에요.<br />1~6월생도 7월 이후에 먼저 받은 돈을 뺀 나머지를 챙겨 줘요.</span></div>
       <div class="chk-row" data-key="chk_02" role="checkbox" aria-checked="false" tabindex="0">
         <div class="chk-box"></div>
         <div class="chk-text">2027년 7월 발표 때 우리 집 받을 돈 확인해요</div>
@@ -791,7 +802,7 @@
         </div>
       </div>
 
-      <div class="explain"><span class="explain-b">쉽게 말하면</span><span>‘보육료 6% 인상’은 <strong>내 통장에 현금이 들어오는 게 아니에요.</strong> 나라가 어린이집에 보내는 돈이 올라서 보육 환경에 보태지는 거예요.</span></div>
+      <div class="explain"><span class="explain-b">쉽게 말하면</span><span>‘보육료 6% 인상’은 <strong>내 통장에 현금이 들어오는 게 아니에요.</strong><br />나라가 어린이집에 보내는 돈이 올라 보육 환경에 보태지는 거예요.</span></div>
       <div class="chk-row" data-key="chk_03" role="checkbox" aria-checked="false" tabindex="0">
         <div class="chk-box"></div>
         <div class="chk-text">우리 아이 나이(0~2세 / 3세반)에 맞는 혜택 확인했어요</div>
@@ -833,7 +844,7 @@
         </div>
       </div>
 
-      <div class="explain"><span class="explain-b">쉽게 말하면</span><span><strong>먼저 쓰고 나중에 달라고 하면 안 돼요!</strong> 꼭 신청해서 승인 문자 받은 뒤에 도우미님을 부르세요.</span></div>
+      <div class="explain"><span class="explain-b">쉽게 말하면</span><span><strong>먼저 쓰고 나중에 청구하면 안 돼요.</strong><br />꼭 신청해서 승인 문자를 받은 뒤에 도우미님을 부르세요.</span></div>
       <div class="chk-row" data-key="chk_04" role="checkbox" aria-checked="false" tabindex="0">
         <div class="chk-box"></div>
         <div class="chk-text">출산 후 60일 전에 꼭 신청하기로 달력에 적었어요</div>
@@ -871,7 +882,7 @@
         </div>
       </div>
 
-      <div class="explain"><span class="explain-b">쉽게 말하면</span><span><strong>엄마·아빠 둘 다 되는 건</strong> 고용보험에 가입된 배달·방문강사·예술인 같은 경우예요. 정확한 신청 방법은 2027년 공고 뜨면 꼭 확인하세요!</span></div>
+      <div class="explain"><span class="explain-b">쉽게 말하면</span><span><strong>엄마·아빠 둘 다 되는 건</strong> 고용보험에 가입된 배달·방문강사·예술인 같은 경우예요.<br />정확한 신청 방법은 2027년 공고가 뜨면 꼭 확인하세요.</span></div>
       <div class="chk-row" data-key="chk_05" role="checkbox" aria-checked="false" tabindex="0">
         <div class="chk-box"></div>
         <div class="chk-text">우리 집이 어떤 쪽에 해당하는지 체크했어요</div>
