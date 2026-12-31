@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>2027 육아정책 5가지 한눈에 보기</title>
-  <meta name="description" content="2027년부터 바뀌는 육아정책 5가지를 도식과 인포그래픽으로 쉽고 한눈에 정리한 안내 페이지" />
+  <title>2027 육아정책 5가지 쉬운 정리</title>
+  <meta name="description" content="어려운 정책 용어 없이 그림과 쉬운 말로 1분 만에 보는 2027년 육아정책 5가지" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
@@ -29,7 +29,6 @@
       font-style: normal;
       font-display: swap;
     }
-
     :root {
       --bg: #F5F6F8;
       --card: #FFFFFF;
@@ -136,7 +135,6 @@
     }
     .kpi-val.blue { color: var(--blue); }
     .kpi-val.indigo { color: var(--indigo); }
-    .kpi-val.green { color: var(--green); }
     .kpi-val.amber { color: var(--amber); }
 
     /* Jump Pills */
@@ -209,7 +207,7 @@
       color: var(--ink);
     }
     .card-one {
-      margin: 3px 0 0;
+      margin: 4px 0 0;
       font-size: 13.5px;
       color: var(--ink-2);
       font-weight: 500;
@@ -233,7 +231,6 @@
       justify-content: space-between;
     }
 
-    /* 01 Timeline Split */
     .split-2 {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -241,7 +238,7 @@
     }
     .box {
       border-radius: 14px;
-      padding: 12px;
+      padding: 12px 10px;
       text-align: center;
     }
     .box.warn { background: var(--red-soft); border: 1.5px solid #FECDD3; }
@@ -265,7 +262,7 @@
       font-size: 12px;
       color: var(--ink-2);
       font-weight: 500;
-      line-height: 1.35;
+      line-height: 1.38;
     }
 
     .chip-row {
@@ -282,7 +279,7 @@
     }
     .chip-head {
       font-family: var(--font-display);
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 800;
       margin-bottom: 6px;
     }
@@ -306,23 +303,31 @@
       color: var(--ink-2);
     }
 
-    /* 02 Stacked Bar + Quarter Flow */
+    /* Stacked Bars */
     .stack-bar {
       display: flex;
-      height: 44px;
+      height: 46px;
       border-radius: 12px;
       overflow: hidden;
       font-family: var(--font-display);
       font-weight: 800;
-      font-size: 13.5px;
+      font-size: 13px;
     }
     .stack-seg {
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
       color: #fff;
       text-align: center;
       padding: 0 6px;
+      line-height: 1.2;
+    }
+    .stack-seg small {
+      font-family: var(--font-body);
+      font-size: 10.5px;
+      font-weight: 600;
+      opacity: 0.9;
     }
     .stack-seg.s1 { background: var(--indigo); flex: 1; }
     .stack-seg.s2 { background: #818CF8; flex: 1; }
@@ -369,7 +374,7 @@
     }
     .mini-stats b { color: var(--ink); font-family: var(--font-display); }
 
-    /* 03 Age Step Chart */
+    /* Step Chart */
     .steps-chart {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -401,14 +406,16 @@
       justify-content: center;
       font-family: var(--font-display);
       font-weight: 800;
-      font-size: 14px;
+      font-size: 13.5px;
       padding: 8px 4px;
+      text-align: center;
+      line-height: 1.2;
     }
-    .bar-shape.b1 { height: 54px; background: #D1FAE5; color: #065F46; }
-    .bar-shape.b2 { height: 74px; background: var(--green); color: #fff; }
-    .bar-shape.b3 { height: 90px; background: #E2E8F0; color: #334155; }
+    .bar-shape.b1 { height: 58px; background: #D1FAE5; color: #065F46; }
+    .bar-shape.b2 { height: 76px; background: var(--green); color: #fff; }
+    .bar-shape.b3 { height: 92px; background: #E2E8F0; color: #334155; }
     .bar-cap {
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 700;
       color: var(--ink);
       margin-top: 6px;
@@ -419,7 +426,7 @@
       font-weight: 500;
     }
 
-    /* 04 Flow Arrows */
+    /* Flow Arrows */
     .flow {
       display: grid;
       grid-template-columns: 1fr auto 1fr auto 1fr;
@@ -456,7 +463,7 @@
       font-size: 14px;
     }
 
-    /* 05 3-month Bars */
+    /* 3-month Bars */
     .months {
       display: grid;
       grid-template-columns: 1fr 1fr 1fr 1.15fr;
@@ -487,23 +494,28 @@
       margin-top: 2px;
     }
 
-    /* Note Line */
-    .note {
+    /* Plain Explain Note */
+    .explain {
+      background: #FFF8EB;
+      color: #78350F;
+      border-radius: 12px;
+      padding: 11px 13px;
+      font-size: 13.5px;
+      font-weight: 500;
+      line-height: 1.48;
       display: flex;
       align-items: flex-start;
-      gap: 7px;
-      background: #FFF8EB;
-      color: #92400E;
-      border-radius: 12px;
-      padding: 10px 12px;
-      font-size: 13px;
-      font-weight: 600;
-      line-height: 1.42;
+      gap: 8px;
     }
-    .note-dot {
+    .explain-b {
       font-family: var(--font-display);
       font-weight: 800;
+      color: var(--amber);
       flex-shrink: 0;
+    }
+    .explain strong {
+      font-weight: 700;
+      color: #78350F;
     }
 
     /* Check Row */
@@ -620,8 +632,8 @@
     <section class="hero">
       <div class="hero-top">
         <div>
-          <h1 class="hero-title">2027 육아정책 5개<br />한눈에 정리</h1>
-          <p class="hero-sub">영상에 못 담은 조건과 날짜를<br />그림으로 딱 필요한 만큼만 모았어요.</p>
+          <h1 class="hero-title">2027 육아정책 5개<br />쉽게 한눈에 정리</h1>
+          <p class="hero-sub">어려운 말 다 빼고, 그림이랑<br />쉬운 말로 1분 만에 볼 수 있게 모았어요.</p>
         </div>
         <img class="hero-img" src="hero-sheep.png" alt="2027 아기 양 일러스트" />
       </div>
@@ -651,7 +663,7 @@
       <a class="pill" href="#p3">3. 무상보육</a>
       <a class="pill" href="#p4">4. 산후도우미</a>
       <a class="pill" href="#p5">5. 프리랜서</a>
-      <a class="pill" href="#links">신청 사이트</a>
+      <a class="pill" href="#links">신청하는 곳</a>
     </nav>
 
     <!-- 01 -->
@@ -660,28 +672,28 @@
         <div class="num c1">1</div>
         <div>
           <h2 class="card-title">1월 21일부터 출산지원금 일부 자동지급</h2>
-          <p class="card-one">출생일 기준으로 신청 방법이 달라져요.</p>
+          <p class="card-one">출생신고만 하면 3가지는 나라가 알아서 챙겨줘요.</p>
         </div>
       </div>
 
       <div class="diagram">
-        <div class="diag-label"><span>출생일 기준 분기</span><span>핵심: 2027.01.21</span></div>
+        <div class="diag-label"><span>언제 태어났냐에 따라 달라져요</span><span>기준일 2027.01.21</span></div>
         <div class="split-2">
           <div class="box warn">
             <div class="box-date">~ 2027.1.20 출생</div>
             <div class="box-big">직접 신청</div>
-            <div class="box-desc">60일 넘기면 소급 불가<br />신청한 달부터만 지급</div>
+            <div class="box-desc">60일 넘게 늦으면<br />지난 달 돈은 못 받아요</div>
           </div>
           <div class="box ok">
             <div class="box-date">2027.1.21 ~ 출생</div>
-            <div class="box-big">자동 지급</div>
-            <div class="box-desc">출생신고만 하면<br />3종은 따로 신청 X</div>
+            <div class="box-big">알아서 지급</div>
+            <div class="box-desc">출생신고만 하면<br />3가지는 신청 안 해도 돼요</div>
           </div>
         </div>
 
         <div class="chip-row">
           <div class="chip-group">
-            <div class="chip-head blue">자동 지급 3종</div>
+            <div class="chip-head blue">자동으로 주는 3가지</div>
             <div class="chips">
               <span class="chip">아동수당</span>
               <span class="chip">부모급여</span>
@@ -689,19 +701,19 @@
             </div>
           </div>
           <div class="chip-group">
-            <div class="chip-head gray">따로 신청</div>
+            <div class="chip-head gray">따로 신청할 것</div>
             <div class="chips">
               <span class="chip gray">산후도우미</span>
-              <span class="chip gray">지자체 지원금</span>
+              <span class="chip gray">우리 동네 축하금</span>
             </div>
           </div>
         </div>
       </div>
 
-      <div class="note"><span class="note-dot">!</span><span>전부 자동은 아니에요. 산후도우미·지자체 출산축하금은 1월 21일 이후 출생아도 직접 신청해야 해요.</span></div>
+      <div class="explain"><span class="explain-b">쉽게 말하면</span><span><strong>전부 자동은 아니에요.</strong> 산후도우미나 시·구에서 주는 출산축하금은 1월 21일 이후에 낳아도 꼭 직접 신청해야 해요.</span></div>
       <div class="chk-row" data-key="chk_01" role="checkbox" aria-checked="false" tabindex="0">
         <div class="chk-box"></div>
-        <div class="chk-text">우리 아기 출생일 기준 신청 여부 확인 완료</div>
+        <div class="chk-text">우리 아기 출생일 기준으로 신청 방법 확인했어요</div>
       </div>
     </section>
 
@@ -711,37 +723,37 @@
         <div class="num c2">2</div>
         <div>
           <h2 class="card-title">아동기본수당 월 20만원 · 아이맞이지원금 1,000만원</h2>
-          <p class="card-one">2027년 7월 시행 예정 · 2027년생 소급 적용</p>
+          <p class="card-one">2027년 7월에 시작하고, 1월생부터 빠진 돈까지 챙겨줘요.</p>
         </div>
       </div>
 
       <div class="diagram">
-        <div class="diag-label"><span>아동기본수당 월 20만원 구성</span><span>13세 미만</span></div>
-        <div class="stack-bar" role="img" aria-label="현금 10만원과 지역사랑상품권 10만원 반반 구성">
-          <div class="stack-seg s1">현금 10만</div>
-          <div class="stack-seg s2">지역상품권 10만</div>
+        <div class="diag-label"><span>매달 20만원 어떻게 주나요?</span><span>13세 미만</span></div>
+        <div class="stack-bar" role="img" aria-label="현금 10만원과 동네 상품권 10만원 반반">
+          <div class="stack-seg s1">현금 10만<small>내 통장으로</small></div>
+          <div class="stack-seg s2">상품권 10만<small>동네 지역화폐</small></div>
         </div>
       </div>
 
       <div class="diagram">
-        <div class="diag-label"><span>아이맞이지원금 1,000만원 지급</span><span>첫째 · 4회 분할</span></div>
+        <div class="diag-label"><span>1,000만원 한 번에 주나요? 아니요!</span><span>첫째 · 4번 나눠 지급</span></div>
         <div class="quarters">
-          <div class="q-box"><div class="q-tag">1분기</div><div class="q-amt">250만</div></div>
-          <div class="q-box"><div class="q-tag">2분기</div><div class="q-amt">250만</div></div>
-          <div class="q-box"><div class="q-tag">3분기</div><div class="q-amt">250만</div></div>
-          <div class="q-box"><div class="q-tag">4분기</div><div class="q-amt">250만</div></div>
+          <div class="q-box"><div class="q-tag">1번째</div><div class="q-amt">250만</div></div>
+          <div class="q-box"><div class="q-tag">2번째</div><div class="q-amt">250만</div></div>
+          <div class="q-box"><div class="q-tag">3번째</div><div class="q-amt">250만</div></div>
+          <div class="q-box"><div class="q-tag">4번째</div><div class="q-amt">250만</div></div>
         </div>
         <div class="mini-stats">
           <span>둘째 <b>1,200만</b></span>
           <span>셋째+ <b>1,500만</b></span>
-          <span>우대지역 <b>+500만</b></span>
+          <span>지방 우대 <b>+500만</b></span>
         </div>
       </div>
 
-      <div class="note"><span class="note-dot">!</span><span>기존 수당과 통합 개편되는 구조예요. 2027년 1~6월 출생아는 7월 시행 뒤 차액을 정산해 받아요.</span></div>
+      <div class="explain"><span class="explain-b">쉽게 말하면</span><span>예전 수당 위에 더 얹어주는 게 아니라 <strong>하나로 합쳐서 새로 주는 돈</strong>이에요. 1~6월에 태어난 아기는 7월 이후에 <strong>먼저 받은 돈 뺀 나머지</strong>를 챙겨 줘요.</span></div>
       <div class="chk-row" data-key="chk_02" role="checkbox" aria-checked="false" tabindex="0">
         <div class="chk-box"></div>
-        <div class="chk-text">2027년 7월 시행 공고 때 차액 정산 확인</div>
+        <div class="chk-text">2027년 7월 발표 때 우리 집 받을 돈 확인해요</div>
       </div>
     </section>
 
@@ -751,38 +763,38 @@
         <div class="num c3">3</div>
         <div>
           <h2 class="card-title">무상교육·보육 확대, 보육료 단가 6% 인상</h2>
-          <p class="card-one">연령별로 지원 방식이 한눈에 달라져요.</p>
+          <p class="card-one">우리 아이 나이에 따라 원비 지원이 달라져요.</p>
         </div>
       </div>
 
       <div class="diagram">
-        <div class="diag-label"><span>어린이집 · 유치원 연령별 변화</span><span>2027년 확정</span></div>
+        <div class="diag-label"><span>어린이집 · 유치원 나이별 변화</span><span>2027년 확정</span></div>
         <div class="steps-chart">
           <div class="bar-col">
-            <div class="bar-pill green">+6%</div>
-            <div class="bar-shape b1">단가 인상</div>
+            <div class="bar-pill green">+6% UP</div>
+            <div class="bar-shape b1">지원비<br />인상</div>
             <div class="bar-cap">0 ~ 2세</div>
-            <div class="bar-sub">바우처 단가</div>
+            <div class="bar-sub">기관에 더 지원</div>
           </div>
           <div class="bar-col">
-            <div class="bar-pill new">신규 확대</div>
-            <div class="bar-shape b2">무상</div>
+            <div class="bar-pill new">새로 추가!</div>
+            <div class="bar-shape b2">기본 원비<br />무료</div>
             <div class="bar-cap">만 3세반</div>
-            <div class="bar-sub">2027년 추가</div>
+            <div class="bar-sub">2027년부터</div>
           </div>
           <div class="bar-col">
-            <div class="bar-pill gray">유지</div>
-            <div class="bar-shape b3">무상</div>
+            <div class="bar-pill gray">계속 무료</div>
+            <div class="bar-shape b3">기본 원비<br />무료</div>
             <div class="bar-cap">만 4 ~ 5세</div>
-            <div class="bar-sub">기존 적용</div>
+            <div class="bar-sub">기존과 같음</div>
           </div>
         </div>
       </div>
 
-      <div class="note"><span class="note-dot">!</span><span>보육료 6% 인상은 부모 통장으로 현금이 들어오는 게 아니라, 기관 지원 바우처 단가가 오르는 거예요.</span></div>
+      <div class="explain"><span class="explain-b">쉽게 말하면</span><span>‘보육료 6% 인상’은 <strong>내 통장에 현금이 들어오는 게 아니에요.</strong> 나라가 어린이집에 보내는 돈이 올라서 보육 환경에 보태지는 거예요.</span></div>
       <div class="chk-row" data-key="chk_03" role="checkbox" aria-checked="false" tabindex="0">
         <div class="chk-box"></div>
-        <div class="chk-text">우리 아이 연령대(0~2세 / 3세반) 적용 확인</div>
+        <div class="chk-text">우리 아이 나이(0~2세 / 3세반)에 맞는 혜택 확인했어요</div>
       </div>
     </section>
 
@@ -792,39 +804,39 @@
         <div class="num c4">4</div>
         <div>
           <h2 class="card-title">산후도우미 정부지원 최대 1,035,000원</h2>
-          <p class="card-one">단태아 첫째 · 표준 10일 · 중위소득 150% 이하 기준</p>
+          <p class="card-one">첫째 한 명 · 기본 10일 · 소득 기준(중위 150% 이하) 기준</p>
         </div>
       </div>
 
       <div class="diagram">
-        <div class="diag-label"><span>총 이용요금 151만 2천원 중 비중</span><span>정부 68.5%</span></div>
-        <div class="stack-bar" role="img" aria-label="정부지원금 103만 5천원과 본인부담금 47만 7천원">
-          <div class="stack-seg g1">지원 103.5만</div>
-          <div class="stack-seg g2">본인 47.7만</div>
+        <div class="diag-label"><span>전체 요금 151만 2천원 중에 이만큼!</span><span>나라가 약 69% 부담</span></div>
+        <div class="stack-bar" role="img" aria-label="나라가 내주는 돈 103만 5천원과 내가 내는 돈 47만 7천원">
+          <div class="stack-seg g1">나라 지원 103.5만<small>68.5%</small></div>
+          <div class="stack-seg g2">내가 낼 돈<small>47.7만</small></div>
         </div>
 
         <div class="flow">
           <div class="flow-node">
             <div class="flow-t">예정일 40일 전</div>
-            <div class="flow-s">신청 시작</div>
+            <div class="flow-s">미리 신청 가능</div>
           </div>
           <div class="flow-arrow">›</div>
           <div class="flow-node hi">
             <div class="flow-t">출산 후 60일</div>
-            <div class="flow-s">신청 마감</div>
+            <div class="flow-s">신청 꼭 끝내기</div>
           </div>
           <div class="flow-arrow">›</div>
           <div class="flow-node">
             <div class="flow-t">출산 후 90일</div>
-            <div class="flow-s">사용 기한</div>
+            <div class="flow-s">이 안에 다 쓰기</div>
           </div>
         </div>
       </div>
 
-      <div class="note"><span class="note-dot">!</span><span>미리 도우미를 쓰고 나중에 청구(소급)할 수 없어요. 꼭 신청하고 승인된 뒤에 시작하세요.</span></div>
+      <div class="explain"><span class="explain-b">쉽게 말하면</span><span><strong>먼저 쓰고 나중에 달라고 하면 안 돼요!</strong> 꼭 신청해서 승인 문자 받은 뒤에 도우미님을 부르세요.</span></div>
       <div class="chk-row" data-key="chk_04" role="checkbox" aria-checked="false" tabindex="0">
         <div class="chk-box"></div>
-        <div class="chk-text">복지로 / 보건소 신청 기한(출산 후 60일) 메모</div>
+        <div class="chk-text">출산 후 60일 전에 꼭 신청하기로 달력에 적었어요</div>
       </div>
     </section>
 
@@ -834,48 +846,48 @@
         <div class="num c5">5</div>
         <div>
           <h2 class="card-title">고용보험 없는 프리랜서 부모도 육아수당 150만원</h2>
-          <p class="card-one">2027년 6월 시행 예정 · 3개월 분할 지급</p>
+          <p class="card-one">2027년 6월부터 · 세 달 나눠서 통장으로</p>
         </div>
       </div>
 
       <div class="diagram">
-        <div class="diag-label"><span>지급 구조</span><span>월 50만 × 3개월</span></div>
+        <div class="diag-label"><span>어떻게 받나요?</span><span>한 달에 50만 × 3번</span></div>
         <div class="months">
-          <div class="m-box"><div class="m-label">1개월차</div><div class="m-val">50만</div></div>
-          <div class="m-box"><div class="m-label">2개월차</div><div class="m-val">50만</div></div>
-          <div class="m-box"><div class="m-label">3개월차</div><div class="m-val">50만</div></div>
-          <div class="m-box total"><div class="m-label">합계</div><div class="m-val">150만원</div></div>
+          <div class="m-box"><div class="m-label">1번째 달</div><div class="m-val">50만</div></div>
+          <div class="m-box"><div class="m-label">2번째 달</div><div class="m-val">50만</div></div>
+          <div class="m-box"><div class="m-label">3번째 달</div><div class="m-val">50만</div></div>
+          <div class="m-box total"><div class="m-label">총 합계</div><div class="m-val">150만원</div></div>
         </div>
 
         <div class="split-2" style="margin-top:10px;">
           <div class="chip-group">
-            <div class="chip-head gray">고용보험 없음</div>
-            <div class="box-desc" style="text-align:left; font-size:12.5px; color:var(--ink);">프리랜서 · 1인 자영업자<br /><b>출산 여성</b> (전년 소득 240만↑)</div>
+            <div class="chip-head gray">고용보험 없을 때</div>
+            <div class="box-desc" style="text-align:left; font-size:12.5px; color:var(--ink);">프리랜서 · 1인 사장님<br /><b>출산한 엄마</b> (작년 번 돈 240만↑)</div>
           </div>
           <div class="chip-group">
-            <div class="chip-head blue">고용보험 가입</div>
-            <div class="box-desc" style="text-align:left; font-size:12.5px; color:var(--ink);">노무제공자 · 예술인<br /><b>엄마 · 아빠 모두</b> 해당</div>
+            <div class="chip-head blue">고용보험 있을 때</div>
+            <div class="box-desc" style="text-align:left; font-size:12.5px; color:var(--ink);">특수고용직 · 예술인<br /><b>엄마 · 아빠 모두</b> 해당</div>
           </div>
         </div>
       </div>
 
-      <div class="note"><span class="note-dot">!</span><span>‘부모 모두’는 고용보험 가입 노무·예술인 기준이에요. 최종 신청 창구와 서류는 2027년 공고를 확인해 주세요.</span></div>
+      <div class="explain"><span class="explain-b">쉽게 말하면</span><span><strong>엄마·아빠 둘 다 되는 건</strong> 고용보험에 가입된 배달·방문강사·예술인 같은 경우예요. 정확한 신청 방법은 2027년 공고 뜨면 꼭 확인하세요!</span></div>
       <div class="chk-row" data-key="chk_05" role="checkbox" aria-checked="false" tabindex="0">
         <div class="chk-box"></div>
-        <div class="chk-text">우리 집 해당 유형(출산 여성 / 노무·예술인) 체크</div>
+        <div class="chk-text">우리 집이 어떤 쪽에 해당하는지 체크했어요</div>
       </div>
     </section>
 
     <section class="links-card" id="links">
-      <h2 class="links-title">공식 신청 · 조회 사이트</h2>
+      <h2 class="links-title">여기서 신청 · 확인하세요</h2>
       <div class="links-grid">
         <a class="link-btn" href="https://www.bokjiro.go.kr" target="_blank" rel="noopener noreferrer">
           <span class="link-name">복지로</span>
-          <span class="link-sub">아동수당 · 산후도우미</span>
+          <span class="link-sub">나라 지원금 신청</span>
         </a>
         <a class="link-btn" href="https://www.gov.kr" target="_blank" rel="noopener noreferrer">
           <span class="link-name">정부24</span>
-          <span class="link-sub">행복출산 원스톱</span>
+          <span class="link-sub">출생신고 + 한 번에 신청</span>
         </a>
         <a class="link-btn" href="https://www.socialservice.or.kr" target="_blank" rel="noopener noreferrer">
           <span class="link-name">사회서비스</span>
@@ -883,14 +895,14 @@
         </a>
         <a class="link-btn" href="https://www.work24.go.kr" target="_blank" rel="noopener noreferrer">
           <span class="link-name">고용24</span>
-          <span class="link-sub">육아휴직 · 육아수당</span>
+          <span class="link-sub">프리랜서 · 육아수당</span>
         </a>
       </div>
     </section>
 
     <p class="footer">
-      2026년 12월 기준 공개 확정·발표 자료로 정리했어요.<br />
-      시행 전인 제도는 2027년 공식 공고에서 세부 기준을 꼭 다시 확인해 주세요.
+      2026년 12월 기준 발표된 내용으로 쉽게 풀었어요.<br />
+      아직 시작 전인 제도는 2027년 공식 공고에서 세부 조건을 꼭 다시 봐 주세요.
     </p>
   </div>
 
